@@ -1,0 +1,2551 @@
+{
+  "schemaVersion": 1,
+  "id": "psych",
+  "name": "Psych Exam 3",
+  "description": "Social psych through treatments — 211 terms.",
+  "createdAt": "2026-05-07",
+  "updatedAt": "2026-05-07",
+  "source": "bundled",
+  "categoriesOrder": [
+    "Social Psych",
+    "Consciousness",
+    "Personality",
+    "Stress & Health",
+    "Psychopathology",
+    "Treatments"
+  ],
+  "terms": [
+    {
+      "id": 1,
+      "term": "Frustration-Aggression Hypothesis",
+      "definitions": [
+        "Aggression is triggered when a goal is blocked (frustration)."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 2,
+      "term": "Proactive Aggression",
+      "definitions": [
+        "Planned, purposeful aggression toward a specific goal. Only when benefit outweighs cost; not associated with heightened arousal."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 3,
+      "term": "Reactive Aggression",
+      "definitions": [
+        "Aggression in response to a negative affective state (pain or anger). Not always directed at a relevant target; can occur even when costs outweigh benefits."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 4,
+      "term": "Gender Differences in Aggression",
+      "definitions": [
+        "Men perpetrate almost all violent crime; women are most likely victims. Women's aggression tends to be proactive rather than reactive, and more often involves causing social harm, especially toward romantic rivals."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 5,
+      "term": "Testosterone & Aggression",
+      "definitions": [
+        "Strongly linked to aggression. Increases confidence, power feelings, and provocation sensitivity; decreases sensitivity to retaliation/threat."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 6,
+      "term": "Prisoner's Dilemma",
+      "definitions": [
+        "A game-theory scenario illustrating the risk of cooperation: both benefit most from mutual cooperation, but each is tempted to defect for the highest individual gain."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 7,
+      "term": "In-Group Favoritism",
+      "definitions": [
+        "The tendency to preferentially cooperate with and favor members of one's own group, even in arbitrary groups."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 8,
+      "term": "Common Knowledge Effect",
+      "definitions": [
+        "Groups limit discussion to information everyone already knows, so unique expert knowledge gets ignored."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 9,
+      "term": "Group Polarization",
+      "definitions": [
+        "Group discussion pushes decisions and opinions toward the extreme relative to individual positions."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 10,
+      "term": "Groupthink",
+      "definitions": [
+        "Groups sacrifice the best decision for an acceptable one to maintain harmony."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 11,
+      "term": "Deindividuation",
+      "definitions": [
+        "Loss of individual identity and self-awareness in a group, leading to disinhibited behavior."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 12,
+      "term": "Diffusion of Responsibility",
+      "definitions": [
+        "Each person feels less personally responsible for acting when others are present."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 13,
+      "term": "Social Loafing",
+      "definitions": [
+        "People exert less effort on a task when working in a group compared to working alone."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 14,
+      "term": "Bystander Effect",
+      "definitions": [
+        "People are less likely to help someone in need when other people are present."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 15,
+      "term": "Kin Selection",
+      "definitions": [
+        "We help those who share our genes because it increases the likelihood our genes are passed on."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 16,
+      "term": "Reciprocal Altruism",
+      "definitions": [
+        "We help others with the expectation that they will help us in return."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 17,
+      "term": "Why Women Are More Selective (Mate Choice)",
+      "definitions": [
+        "The sex with greater parental investment is more selective. Women's higher investment raises the stakes of mate choice."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 18,
+      "term": "Physical Attractiveness Cues",
+      "definitions": [
+        "Symmetry (absence of disease), body shape (fertility), age (fertility in women, resource access in men). Associated with higher income across race and gender."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 19,
+      "term": "Mere Exposure Effect",
+      "definitions": [
+        "The more we encounter someone, the more we tend to like them. Proximity facilitates this."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 20,
+      "term": "Homophily",
+      "definitions": [
+        "The tendency to be attracted to people who are similar to us in attitudes, values, and characteristics."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 21,
+      "term": "Passionate vs. Companionate Love",
+      "definitions": [
+        "Passionate love starts high and declines; companionate love starts low and gradually increases, eventually surpassing passionate love in long-term relationships."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 22,
+      "term": "Interdependence Theory",
+      "definitions": [
+        "We stay in relationships as long as benefits outweigh costs; we seek equity in long-term relationships."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 23,
+      "term": "Category-Based vs. Target-Based Inferences",
+      "definitions": [
+        "Both use mPFC. Category-based inferences lead to stereotypes. Target-based inferences lead to attributions about individual behavior."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 24,
+      "term": "Stereotype",
+      "definitions": [
+        "An inference based on group membership; can be positive, negative, or neutral."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 25,
+      "term": "Prejudice",
+      "definitions": [
+        "A negative evaluation of another person based on group membership; always negative."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 26,
+      "term": "Discrimination",
+      "definitions": [
+        "Negative behavior toward another person based on group membership; always negative."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 27,
+      "term": "Why Stereotypes Can Be Helpful",
+      "definitions": [
+        "Stereotypes guide behavior to promote affiliation and facilitate relationships. Most useful when within-group variability is low, but for humans it is almost always high."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 28,
+      "term": "Illusory Correlation",
+      "definitions": [
+        "A perceived association between a group and a behavior that doesn't exist or is exaggerated, especially when both are uncommon."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 29,
+      "term": "Behavioral Confirmation (Self-Fulfilling Prophecy)",
+      "definitions": [
+        "People behave the way they are expected to based on a stereotype, confirming the perceiver's beliefs."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 30,
+      "term": "Stereotype Threat",
+      "definitions": [
+        "Awareness of a negative stereotype about one's group can impair performance on relevant tasks."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 31,
+      "term": "Perceptual Confirmation",
+      "definitions": [
+        "Observers see what they expect to see, perceiving behavior in line with stereotypes even when it isn't there."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 32,
+      "term": "Subtyping",
+      "definitions": [
+        "Deciding a target is the exception to the rule, preserving the stereotype rather than updating it."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 33,
+      "term": "Implicit Association Test (IAT)",
+      "definitions": [
+        "Measures implicit bias. 70% of White Americans more easily associate White faces with positive concepts; 40% of Black Americans show the same pattern."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 34,
+      "term": "Dispositional Attribution",
+      "definitions": [
+        "Explaining behavior as caused by a person's internal traits or character."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 35,
+      "term": "Situational Attribution",
+      "definitions": [
+        "Explaining behavior as caused by external circumstances or context."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 36,
+      "term": "Fundamental Attribution Error",
+      "definitions": [
+        "The tendency to mistakenly make dispositional attributions for others' behavior instead of situational ones."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 37,
+      "term": "Actor-Observer Effect",
+      "definitions": [
+        "We attribute our own behavior to situational factors but others' behavior to dispositional factors."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 38,
+      "term": "Hedonic Motive (Influence)",
+      "definitions": [
+        "Appeals to what feels good — using rewards and punishments to influence behavior."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 39,
+      "term": "Overjustification Effect",
+      "definitions": [
+        "When an external reward undermines intrinsic motivation — people stop enjoying something once an external reward is introduced or removed."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 40,
+      "term": "Reactance",
+      "definitions": [
+        "When people feel their freedom is threatened, they push back and do the opposite of what is requested."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 41,
+      "term": "Approval Motive (Influence)",
+      "definitions": [
+        "We change behavior to match what others do or what is socially expected, driven by desire for approval."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 42,
+      "term": "Normative Influence",
+      "definitions": [
+        "Changing behavior to match what others do or what is socially expected, driven by desire for approval."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 43,
+      "term": "Door-in-the-Face Technique",
+      "definitions": [
+        "Start with a large unreasonable request that will be refused, then follow up with the smaller request you actually want."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 44,
+      "term": "Asch's Line Experiments",
+      "definitions": [
+        "Conformity studies where participants conformed to an obviously incorrect group answer about line lengths due to social pressure."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 45,
+      "term": "Conformity",
+      "definitions": [
+        "Changing one's behavior to match the group."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 46,
+      "term": "Milgram's Obedience Experiments",
+      "definitions": [
+        "Participants administered what they believed were dangerous shocks because an authority figure instructed them to, demonstrating the power of obedience."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 47,
+      "term": "Obedience",
+      "definitions": [
+        "Following direct orders from an authority figure."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 48,
+      "term": "Accuracy Motive (Influence)",
+      "definitions": [
+        "We rely on attitudes and beliefs to make decisions; we look to others for information about what is correct, especially in ambiguous situations."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 49,
+      "term": "Informational Influence",
+      "definitions": [
+        "We adopt others' views not for approval, but because we believe they have accurate information."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 50,
+      "term": "Elaboration Likelihood Model",
+      "definitions": [
+        "Two routes to persuasion: central route (motivated analysis of strong arguments) and peripheral route (superficial cues like attractiveness or status)."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 51,
+      "term": "Foot-in-the-Door Technique",
+      "definitions": [
+        "Start with a small request, then escalate to a larger one. Works via cognitive dissonance — people change attitudes to match prior compliance."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 52,
+      "term": "Cognitive Dissonance",
+      "definitions": [
+        "Discomfort felt when actions and attitudes are inconsistent. Resolved by changing one to match the other."
+      ],
+      "category": "Social Psych",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 53,
+      "term": "Phenomenology",
+      "definitions": [
+        "How things seem to the conscious person — the subjective, first-person quality of experience."
+      ],
+      "category": "Consciousness",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 54,
+      "term": "Problem of Other Minds",
+      "definitions": [
+        "We cannot directly access or verify another person's subjective conscious experience."
+      ],
+      "category": "Consciousness",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 55,
+      "term": "Mind-Body Problem",
+      "definitions": [
+        "The unresolved question of how mental phenomena relate to physical phenomena."
+      ],
+      "category": "Consciousness",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 56,
+      "term": "Dualism vs. Materialism",
+      "definitions": [
+        "Dualism: mind and body are fundamentally different. Materialism: all mental phenomena are reducible to physical phenomena."
+      ],
+      "category": "Consciousness",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 57,
+      "term": "Intentionality (Consciousness)",
+      "definitions": [
+        "Consciousness is always about something — it is directed at an object."
+      ],
+      "category": "Consciousness",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 58,
+      "term": "Unity (Consciousness)",
+      "definitions": [
+        "Consciousness integrates information into a single coherent whole."
+      ],
+      "category": "Consciousness",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 59,
+      "term": "Selectivity (Consciousness)",
+      "definitions": [
+        "Consciousness filters out some information and tunes in to specific sensations."
+      ],
+      "category": "Consciousness",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 60,
+      "term": "Transience (Consciousness)",
+      "definitions": [
+        "Consciousness is constantly changing and flowing — a stream of consciousness."
+      ],
+      "category": "Consciousness",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 61,
+      "term": "Minimal Consciousness",
+      "definitions": [
+        "Low-level awareness of sensory experience, such as feeling pain."
+      ],
+      "category": "Consciousness",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 62,
+      "term": "Full Consciousness",
+      "definitions": [
+        "Awareness of the environment along with the ability to reflect on and direct that awareness."
+      ],
+      "category": "Consciousness",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 63,
+      "term": "Self-Consciousness",
+      "definitions": [
+        "Awareness of oneself as the subject of conscious experience."
+      ],
+      "category": "Consciousness",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 64,
+      "term": "Ironic Process of Mental Control",
+      "definitions": [
+        "Trying not to think about something activates monitoring that keeps checking for the unwanted thought, making it more accessible."
+      ],
+      "category": "Consciousness",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 65,
+      "term": "Id, Ego, Superego",
+      "definitions": [
+        "Freud's structural model: Id = primitive drives, Ego = reality-based mediator, Superego = moral conscience. Always in conflict."
+      ],
+      "category": "Consciousness",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 66,
+      "term": "Defense Mechanisms",
+      "definitions": [
+        "The ego's strategies for managing psychic conflict between id, ego, and superego, such as repression and rationalization."
+      ],
+      "category": "Consciousness",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 67,
+      "term": "Freudian / Dynamic Unconscious",
+      "definitions": [
+        "Thoughts, urges, and memories actively kept out of awareness through repression. Descriptive and retroactive, not predictive."
+      ],
+      "category": "Consciousness",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 68,
+      "term": "Cognitive Unconscious",
+      "definitions": [
+        "Modern view: the unconscious is about efficient information processing outside of awareness, not about repression or psychic conflict."
+      ],
+      "category": "Consciousness",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 69,
+      "term": "Dual-Process Theory (System 1 & 2)",
+      "definitions": [
+        "System 1: fast, automatic, unconscious. System 2: slow, deliberate, effortful, conscious."
+      ],
+      "category": "Consciousness",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 70,
+      "term": "Circadian Rhythm",
+      "definitions": [
+        "An approximately 24-hour biological cycle governing sleep-wake patterns."
+      ],
+      "category": "Consciousness",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 71,
+      "term": "Sleep Stages & Brain Waves",
+      "definitions": [
+        "Awake: beta. Drowsy: alpha. Stage 1: theta. Stage 2: sleep spindles & K-complexes. Stage 3/4: delta. REM: sawtooth waves resembling waking state."
+      ],
+      "category": "Consciousness",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 72,
+      "term": "Sleep Cycle Structure",
+      "definitions": [
+        "~90-minute cycles. Early night: more slow-wave sleep. Later night: more REM sleep with REM periods getting longer toward morning."
+      ],
+      "category": "Consciousness",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 73,
+      "term": "Sleep & Memory/Learning",
+      "definitions": [
+        "Sleep is critical for learning and memory. REM deprivation causes psychological problems; slow-wave deprivation causes physical problems."
+      ],
+      "category": "Consciousness",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 74,
+      "term": "Glymphatic System",
+      "definitions": [
+        "Operates during sleep to clear metabolic waste from the brain — daily brain maintenance."
+      ],
+      "category": "Consciousness",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 75,
+      "term": "Insomnia",
+      "definitions": [
+        "Sleep disorder that can be self-induced, secondary to other conditions, or primary. Sedatives help short-term but have long-term consequences."
+      ],
+      "category": "Consciousness",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 76,
+      "term": "Sleep Apnea",
+      "definitions": [
+        "A sleep disorder in which breathing repeatedly stops and starts during sleep."
+      ],
+      "category": "Consciousness",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 77,
+      "term": "Narcolepsy",
+      "definitions": [
+        "A sleep disorder involving sudden, uncontrollable episodes of sleep."
+      ],
+      "category": "Consciousness",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 78,
+      "term": "Night Terrors",
+      "definitions": [
+        "Episodes of intense fear during sleep — distinct from nightmares."
+      ],
+      "category": "Consciousness",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 79,
+      "term": "Sleep Paralysis",
+      "definitions": [
+        "Temporary inability to move or speak while falling asleep or waking up."
+      ],
+      "category": "Consciousness",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 80,
+      "term": "Sleepwalking (Somnambulism)",
+      "definitions": [
+        "Walking or performing complex behaviors while still asleep."
+      ],
+      "category": "Consciousness",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 81,
+      "term": "Features That Make Dreams Distinct",
+      "definitions": [
+        "Intense emotions, illogical thought, fully formed sensations without physical stimuli, uncritical acceptance, and difficulty remembering afterward."
+      ],
+      "category": "Consciousness",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 82,
+      "term": "Activation-Synthesis Model (Dreams)",
+      "definitions": [
+        "Dreams are the brain's attempt to make sense of random neural activity during REM sleep, synthesizing a narrative from random activation."
+      ],
+      "category": "Consciousness",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 83,
+      "term": "Freud's Dream Theory",
+      "definitions": [
+        "Dreams represent unconscious wishes; Freud used dream analysis to uncover unconscious contents of the mind."
+      ],
+      "category": "Consciousness",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 84,
+      "term": "Positive vs. Negative Reinforcement in Substance Use",
+      "definitions": [
+        "Early use: positive reinforcement (pleasure) that peaks then declines. Later: negative reinforcement (avoiding withdrawal) that steadily increases and becomes the dominant driver."
+      ],
+      "category": "Consciousness",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 85,
+      "term": "Tolerance (Drug)",
+      "definitions": [
+        "Needing more of a drug to achieve the same effect over time. Can lead to overdose."
+      ],
+      "category": "Consciousness",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 86,
+      "term": "Conditioned Compensatory Response",
+      "definitions": [
+        "A conditioned response counteracting a drug's effect in familiar contexts. In unfamiliar settings this CR doesn't occur, increasing overdose risk."
+      ],
+      "category": "Consciousness",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 87,
+      "term": "Physical vs. Psychological Dependence",
+      "definitions": [
+        "Physical: stopping use makes you sick. Psychological: strong craving or compulsion to use even without physical withdrawal."
+      ],
+      "category": "Consciousness",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 88,
+      "term": "Stimulants",
+      "definitions": [
+        "Increase behavioral and mental activity. Examples: amphetamines, cocaine, nicotine, caffeine. Act on dopamine, norepinephrine, acetylcholine."
+      ],
+      "category": "Consciousness",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 89,
+      "term": "Depressants",
+      "definitions": [
+        "Decrease behavioral and mental activity. Examples: barbiturates, benzodiazepines, alcohol. Act on GABA."
+      ],
+      "category": "Consciousness",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 90,
+      "term": "Opioids / Narcotics",
+      "definitions": [
+        "Reduce pain and produce pleasure. Examples: heroin, morphine, codeine. Act on endorphin receptors."
+      ],
+      "category": "Consciousness",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 91,
+      "term": "Hallucinogens / Psychedelics",
+      "definitions": [
+        "Alter thoughts and perceptions. LSD/peyote/psilocybin act on serotonin; PCP acts on glutamate."
+      ],
+      "category": "Consciousness",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 92,
+      "term": "Marijuana (Profile)",
+      "definitions": [
+        "Weak addiction potential, little tolerance, minimal withdrawal. Affects judgment, short-term memory, motor control. Can unmask latent psychiatric conditions."
+      ],
+      "category": "Consciousness",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 93,
+      "term": "MDMA (Profile)",
+      "definitions": [
+        "Combination drug with mixed stimulant and psychedelic effects. Acts on serotonin, dopamine, and norepinephrine."
+      ],
+      "category": "Consciousness",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 94,
+      "term": "Expectancy Theory (Alcohol)",
+      "definitions": [
+        "Reactions to alcohol are shaped by expectations — if you expect to become aggressive, you act aggressive."
+      ],
+      "category": "Consciousness",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 95,
+      "term": "Alcohol Myopia",
+      "definitions": [
+        "Alcohol narrows attention to the most salient cues in the environment, causing behavior to become extreme in whatever direction those cues point."
+      ],
+      "category": "Consciousness",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 96,
+      "term": "Self-Report (Personality Inventories)",
+      "definitions": [
+        "Personality measurement where people answer questions about themselves. Easy to administer but subject to response biases."
+      ],
+      "category": "Personality",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 97,
+      "term": "Projective Techniques",
+      "definitions": [
+        "Personality measures using ambiguous stimuli (Rorschach, TAT) supposedly revealing the unconscious. Not reliable or valid."
+      ],
+      "category": "Personality",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 98,
+      "term": "Trait Approach (Personality)",
+      "definitions": [
+        "Traits are stable characteristics on a continuum. Organized hierarchically: broad traits to narrow facets to specific behaviors."
+      ],
+      "category": "Personality",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 99,
+      "term": "Big Five (OCEAN)",
+      "definitions": [
+        "Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism. Maximum variation, minimal overlap; relatively universal; genes account for about 40%."
+      ],
+      "category": "Personality",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 100,
+      "term": "Openness to Experience",
+      "definitions": [
+        "Imaginative vs. down-to-earth; variety-seeking vs. routine; independent vs. conforming."
+      ],
+      "category": "Personality",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 101,
+      "term": "Conscientiousness",
+      "definitions": [
+        "Organized vs. disorganized; careful vs. careless; self-disciplined vs. weak-willed."
+      ],
+      "category": "Personality",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 102,
+      "term": "Extraversion",
+      "definitions": [
+        "Social vs. retiring; fun-loving vs. sober; affectionate vs. reserved."
+      ],
+      "category": "Personality",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 103,
+      "term": "Agreeableness",
+      "definitions": [
+        "Softhearted vs. ruthless; trusting vs. suspicious; helpful vs. uncooperative."
+      ],
+      "category": "Personality",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 104,
+      "term": "Neuroticism",
+      "definitions": [
+        "Worried vs. calm; insecure vs. secure; self-pitying vs. self-satisfied."
+      ],
+      "category": "Personality",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 105,
+      "term": "Heritability of Personality",
+      "definitions": [
+        "Genes account for about 40% of personality; the remaining 60% is environmental factors."
+      ],
+      "category": "Personality",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 106,
+      "term": "Psychodynamic Approach (Personality)",
+      "definitions": [
+        "Freud's framework: id, ego, superego always in conflict; defense mechanisms manage conflict. Descriptive and retroactive, not predictive."
+      ],
+      "category": "Personality",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 107,
+      "term": "Humanistic-Existential Approach",
+      "definitions": [
+        "Humanists focus on self-actualization and flow. Existentialists focus on angst — confronting the inherent anxiety of existence and finding meaning."
+      ],
+      "category": "Personality",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 108,
+      "term": "Self-Actualization & Flow",
+      "definitions": [
+        "Self-actualization: reaching full potential. Flow: the state of optimal engagement — the experiential component of self-actualization."
+      ],
+      "category": "Personality",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 109,
+      "term": "Existential Angst",
+      "definitions": [
+        "The inherent anxiety of human existence — confronting questions of meaning, freedom, and mortality."
+      ],
+      "category": "Personality",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 110,
+      "term": "Person-Situation Controversy",
+      "definitions": [
+        "The debate over whether personality or situation better predicts behavior. Answer: both together best predict behavior."
+      ],
+      "category": "Personality",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 111,
+      "term": "Social-Cognitive Approach (Personality)",
+      "definitions": [
+        "Personality times situation best predicts behavior. Includes personal constructs, outcome expectancies, and locus of control."
+      ],
+      "category": "Personality",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 112,
+      "term": "Personal Constructs",
+      "definitions": [
+        "Unique frameworks individuals use to interpret and predict events — part of the social-cognitive approach."
+      ],
+      "category": "Personality",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 113,
+      "term": "Outcome Expectancies",
+      "definitions": [
+        "Beliefs about the likely consequences of one's behavior."
+      ],
+      "category": "Personality",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 114,
+      "term": "Locus of Control",
+      "definitions": [
+        "Internal: outcomes determined by own actions. External: outcomes determined by external forces."
+      ],
+      "category": "Personality",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 115,
+      "term": "Self-Narratives & Self-Schemas",
+      "definitions": [
+        "We understand ourselves through self-narratives (life stories) and self-schemas (organized knowledge structures about ourselves)."
+      ],
+      "category": "Personality",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 116,
+      "term": "Self-Verification",
+      "definitions": [
+        "The tendency to seek confirmation of our existing self-concept, even if negative."
+      ],
+      "category": "Personality",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 117,
+      "term": "Self-Esteem Development",
+      "definitions": [
+        "Self-esteem is developed through experience and depends heavily on social comparison."
+      ],
+      "category": "Personality",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 118,
+      "term": "Self-Serving Bias",
+      "definitions": [
+        "Attributing successes to ourselves and failures to external factors to maintain high self-esteem."
+      ],
+      "category": "Personality",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 119,
+      "term": "Episodic vs. Chronic Stress",
+      "definitions": [
+        "Episodic is short-term; chronic is long-term. Chronic stressors tend to have greater health impact."
+      ],
+      "category": "Stress & Health",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 120,
+      "term": "Perceived Controllability of Stress",
+      "definitions": [
+        "Believing you can control or influence a stressor reduces the stress response and makes it more manageable."
+      ],
+      "category": "Stress & Health",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 121,
+      "term": "Fight-or-Flight Response",
+      "definitions": [
+        "Immediate stress response: activates HPA axis, releases adrenaline and cortisol, increases heart rate and blood pressure, dilates bronchioles, converts glycogen to glucose, decreases digestive activity."
+      ],
+      "category": "Stress & Health",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 122,
+      "term": "HPA Axis",
+      "definitions": [
+        "Hypothalamus to pituitary to adrenal glands to cortisol release. Key physiological pathway activated during stress."
+      ],
+      "category": "Stress & Health",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 123,
+      "term": "General Adaptation Syndrome (GAS)",
+      "definitions": [
+        "Three-stage stress response: Alarm (fight-or-flight), Resistance (adaptation, unnecessary processes shut down), Exhaustion (reserves depleted, collapse)."
+      ],
+      "category": "Stress & Health",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 124,
+      "term": "Telomeres & Stress",
+      "definitions": [
+        "Telomeres facilitate cell division and shorten each time. Chronic stress and cortisol reduce telomerase, accelerating aging. Meditation and exercise can buffer this."
+      ],
+      "category": "Stress & Health",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 125,
+      "term": "Psychoneuroimmunology",
+      "definitions": [
+        "The field revealing that stress activates the immune response in ways that ultimately weaken the immune system and increase illness susceptibility."
+      ],
+      "category": "Stress & Health",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 126,
+      "term": "Stress & Cardiovascular Health",
+      "definitions": [
+        "Chronic stress leads to sustained high blood pressure, which leads to arterial damage, plaque buildup, atherosclerosis, and coronary heart disease."
+      ],
+      "category": "Stress & Health",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 127,
+      "term": "Atherosclerosis",
+      "definitions": [
+        "Buildup of plaque in arteries caused by chronic high blood pressure damaging arterial walls. Leads to coronary heart disease."
+      ],
+      "category": "Stress & Health",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 128,
+      "term": "Type A Behavior Pattern",
+      "definitions": [
+        "Competitive, hostile, impatient, time-pressured personality. The hostility component is the strongest predictor of cardiovascular disease."
+      ],
+      "category": "Stress & Health",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 129,
+      "term": "Primary Appraisal",
+      "definitions": [
+        "First evaluation of a stressor: Is this a threat, a challenge, or irrelevant?"
+      ],
+      "category": "Stress & Health",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 130,
+      "term": "Secondary Appraisal",
+      "definitions": [
+        "Second evaluation: Can I handle it? Do I have the resources to cope? Together with primary appraisal determines stress response intensity."
+      ],
+      "category": "Stress & Health",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 131,
+      "term": "Repressive Coping",
+      "definitions": [
+        "Avoiding a stressor without processing it. Usually helpful short-term but can lead to longer-term difficulties."
+      ],
+      "category": "Stress & Health",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 132,
+      "term": "Rational Coping",
+      "definitions": [
+        "Actively confronting and working through a stressor via acceptance, exposure, and understanding."
+      ],
+      "category": "Stress & Health",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 133,
+      "term": "Reframing",
+      "definitions": [
+        "Changing how you think about a stressor to reduce its impact. Occurs naturally during journaling or self-reflection."
+      ],
+      "category": "Stress & Health",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 134,
+      "term": "Meditation (Effects)",
+      "definitions": [
+        "Deactivates the default mode network; strengthens cognitive and emotional control networks; lengthens telomeres; increases heart rate variability."
+      ],
+      "category": "Stress & Health",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 135,
+      "term": "Biofeedback",
+      "definitions": [
+        "Provides real-time feedback on bodily processes so people can learn to control physiological stress responses."
+      ],
+      "category": "Stress & Health",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 136,
+      "term": "Aerobic Exercise (Mental Health)",
+      "definitions": [
+        "Improves mood and psychotic symptoms — a physiological strategy for managing stress."
+      ],
+      "category": "Stress & Health",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 137,
+      "term": "Social Support & Stress",
+      "definitions": [
+        "Relationships are healing and preventative. People with higher estrogen are more likely to seek social support under stress."
+      ],
+      "category": "Stress & Health",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 138,
+      "term": "Procrastination & Health",
+      "definitions": [
+        "Linked to heart problems, worse academic performance, and psychological distress."
+      ],
+      "category": "Stress & Health",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 139,
+      "term": "Sickness Response",
+      "definitions": [
+        "Adaptive response to infection (fatigue, withdrawal, fever). Maladaptive in depression — body responds as if sick without actual infection."
+      ],
+      "category": "Stress & Health",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 140,
+      "term": "Placebo Effect",
+      "definitions": [
+        "Believing you are receiving treatment produces measurable physiological improvements even without an active substance."
+      ],
+      "category": "Stress & Health",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 141,
+      "term": "Illusion of Unique Invulnerability",
+      "definitions": [
+        "The belief that bad things happen to others but not to you — contributes to risky behavior."
+      ],
+      "category": "Stress & Health",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 142,
+      "term": "Definition of Psychopathology",
+      "definitions": [
+        "Persistent, dysfunctional behavior that causes distress or impairment, involving impairment of perception, memory, learning, emotions, motivation, thinking, or social processes."
+      ],
+      "category": "Psychopathology",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 143,
+      "term": "Medical Model / DSM",
+      "definitions": [
+        "Clinicians assess signs and symptoms to diagnose. Advantages: destigmatizing, useful for research. Disadvantages: pathologizes normal behavior, large symptom overlap, only describes."
+      ],
+      "category": "Psychopathology",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 144,
+      "term": "DSM-5-TR",
+      "definitions": [
+        "Current Diagnostic and Statistical Manual (2022). 22 broad categories, 200+ disorders."
+      ],
+      "category": "Psychopathology",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 145,
+      "term": "RDoC",
+      "definitions": [
+        "Research Domain Criteria — NIMH initiative organizing psychopathology across levels of analysis (genes to behavior) and domains (biological, psychological, social)."
+      ],
+      "category": "Psychopathology",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 146,
+      "term": "HiTOP",
+      "definitions": [
+        "Hierarchical Taxonomy of Psychopathology — organizes disorders from broad spectra (internalizing, externalizing) through subfactors and symptoms. Captures dimensional, overlapping nature."
+      ],
+      "category": "Psychopathology",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 147,
+      "term": "Diathesis-Stress Model",
+      "definitions": [
+        "Psychopathology arises from the interaction of a diathesis (vulnerability: genes, brain structure, learning) and a stress (trigger: trauma, loss, illness)."
+      ],
+      "category": "Psychopathology",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 148,
+      "term": "Anxiety Disorders (Overview)",
+      "definitions": [
+        "Excessive fear, anxiety, and avoidance that impairs functioning. Often co-occur with one another and with depression."
+      ],
+      "category": "Psychopathology",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 149,
+      "term": "5 Categories of Specific Phobias",
+      "definitions": [
+        "Animals, natural environments, situations, blood/injection/injury, and other (choking, vomiting, loud noises)."
+      ],
+      "category": "Psychopathology",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 150,
+      "term": "Social Anxiety Disorder",
+      "definitions": [
+        "Not just shyness — involves intense fear of humiliation or embarrassment and behavioral avoidance of social situations."
+      ],
+      "category": "Psychopathology",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 151,
+      "term": "Preparedness Theory (Seligman)",
+      "definitions": [
+        "We are biologically predisposed to fear certain stimuli because they posed evolutionary threats."
+      ],
+      "category": "Psychopathology",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 152,
+      "term": "Causes of Phobias",
+      "definitions": [
+        "Preparedness theory, temperament, neurobiological alterations (serotonin, dopamine, amygdala), and learning history (classical conditioning)."
+      ],
+      "category": "Psychopathology",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 153,
+      "term": "Panic Disorder",
+      "definitions": [
+        "Recurrent panic attacks (4+ symptoms) plus persistent fear of having another attack. Often co-occurs with agoraphobia."
+      ],
+      "category": "Psychopathology",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 154,
+      "term": "Agoraphobia",
+      "definitions": [
+        "Intense fear and avoidance of situations where escape might be difficult or help unavailable. Often co-occurs with panic disorder."
+      ],
+      "category": "Psychopathology",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 155,
+      "term": "Generalized Anxiety Disorder (GAD)",
+      "definitions": [
+        "Chronic, excessive, generalized worry plus 3+ symptoms (restlessness, fatigue, concentration difficulties, irritability, muscle tension, sleep problems)."
+      ],
+      "category": "Psychopathology",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 156,
+      "term": "OCD",
+      "definitions": [
+        "Obsessions (intrusive thoughts) plus compulsions (rituals: checking, ordering, washing). About 28% have symptoms; only about 2% meet full criteria."
+      ],
+      "category": "Psychopathology",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 157,
+      "term": "PTSD",
+      "definitions": [
+        "Recurrent intrusions, avoidance, arousal symptoms, and alterations in cognition/mood following trauma. Associated with changes in amygdala, medial PFC, and hippocampus."
+      ],
+      "category": "Psychopathology",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 158,
+      "term": "Major Depressive Disorder (MDD)",
+      "definitions": [
+        "Low mood and/or anhedonia plus additional symptoms lasting 2+ weeks. Usually episodic."
+      ],
+      "category": "Psychopathology",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 159,
+      "term": "Persistent Depressive Disorder (PDD)",
+      "definitions": [
+        "More moderate depressive symptoms lasting 2+ years. Double depression occurs when PDD and MDD are simultaneously present."
+      ],
+      "category": "Psychopathology",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 160,
+      "term": "Anhedonia",
+      "definitions": [
+        "Inability to feel pleasure — a core symptom of major depressive disorder alongside low mood."
+      ],
+      "category": "Psychopathology",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 161,
+      "term": "Helplessness Theory (Depression)",
+      "definitions": [
+        "Automatic attributions of negative events to internal, stable, and global causes lead to depression."
+      ],
+      "category": "Psychopathology",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 162,
+      "term": "Depressogenic Schemas",
+      "definitions": [
+        "Negative cognitive patterns (biased attention, memory, and appraisal) that maintain and deepen depression."
+      ],
+      "category": "Psychopathology",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 163,
+      "term": "Bipolar I vs. Bipolar II",
+      "definitions": [
+        "Bipolar I: at least one depressive plus one full manic episode. Bipolar II: at least one depressive plus one hypomanic episode."
+      ],
+      "category": "Psychopathology",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 164,
+      "term": "Mania",
+      "definitions": [
+        "Elevated, irritable, or expansive mood with grandiosity, decreased sleep need, pressured speech, racing thoughts, recklessness, possibly psychotic features, lasting at least 1 week."
+      ],
+      "category": "Psychopathology",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 165,
+      "term": "Hypomania",
+      "definitions": [
+        "A less severe form of mania that doesn't meet full manic criteria. Characteristic of Bipolar II."
+      ],
+      "category": "Psychopathology",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 166,
+      "term": "Causes of Bipolar Disorder",
+      "definitions": [
+        "Highly heritable, likely polygenic, genes with pleiotropic effects, alterations in dopamine and serotonin, and stress usually precedes a mood episode."
+      ],
+      "category": "Psychopathology",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 167,
+      "term": "Pleiotropy",
+      "definitions": [
+        "When a gene or set of genes increases risk for multiple different disorders."
+      ],
+      "category": "Psychopathology",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 168,
+      "term": "Psychosis",
+      "definitions": [
+        "A break from reality involving hallucinations, delusions, and/or disorganized thinking."
+      ],
+      "category": "Psychopathology",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 169,
+      "term": "Schizophrenia",
+      "definitions": [
+        "Positive symptoms (hallucinations, delusions), negative symptoms (flat affect, withdrawal), and disorganized symptoms. Also affects cognition."
+      ],
+      "category": "Psychopathology",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 170,
+      "term": "Positive vs. Negative Symptoms",
+      "definitions": [
+        "Positive: excess of normal functions (hallucinations, delusions). Negative: reduction of normal functions (flat affect, social withdrawal)."
+      ],
+      "category": "Psychopathology",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 171,
+      "term": "Causes of Schizophrenia",
+      "definitions": [
+        "Genetic vulnerabilities, prenatal exposures, alterations in dopamine neurotransmitter systems, and early adversity."
+      ],
+      "category": "Psychopathology",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 172,
+      "term": "Autism Spectrum Disorder (ASD)",
+      "definitions": [
+        "Impaired empathizing capacity, superior systematizing ability. Associated with multifinality of outcomes."
+      ],
+      "category": "Psychopathology",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 173,
+      "term": "Multifinality",
+      "definitions": [
+        "The same risk factor or disorder can lead to a wide range of different outcomes."
+      ],
+      "category": "Psychopathology",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 174,
+      "term": "ADHD",
+      "definitions": [
+        "Inattention, hyperactivity, or both. Symptoms present for at least 6 months in at least 2 settings."
+      ],
+      "category": "Psychopathology",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 175,
+      "term": "Conduct Disorder",
+      "definitions": [
+        "Heterogeneous symptoms involving violation of others' rights. Often co-occurs with ADHD, substance use disorders, and antisocial personality disorder."
+      ],
+      "category": "Psychopathology",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 176,
+      "term": "Personality Disorders (Overview)",
+      "definitions": [
+        "About 15% of people meet criteria. Probably extremes on trait dimensions. Three clusters: odd/eccentric, dramatic/erratic, anxious/inhibited."
+      ],
+      "category": "Psychopathology",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 177,
+      "term": "Antisocial Personality Disorder (APD)",
+      "definitions": [
+        "3+ of: illegal behavior, deception, impulsivity, physical aggression, recklessness, irresponsibility, lack of remorse. Usually preceded by Conduct Disorder."
+      ],
+      "category": "Psychopathology",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 178,
+      "term": "Psychopathy vs. Sociopathy",
+      "definitions": [
+        "Both under APD. Psychopathy: callous-unemotional, more biologically based. Sociopathy: more environmental/social factors."
+      ],
+      "category": "Psychopathology",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 179,
+      "term": "Nonsuicidal Self-Injury (NSSI)",
+      "definitions": [
+        "Deliberate self-harm without intent to die. Common during adolescence and among people with minoritized sexual and gender identities."
+      ],
+      "category": "Psychopathology",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 180,
+      "term": "Barriers to Mental Health Care",
+      "definitions": [
+        "Only about 18% with psychopathology receive treatment. Takes 10+ years on average. Most treatment is inadequate, especially for young, Black, and Southern U.S. populations."
+      ],
+      "category": "Treatments",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 181,
+      "term": "Types of Treatment Providers",
+      "definitions": [
+        "Psychologists (PhD/PsyD), Psychiatrists (MD, prescribe meds), Clinical social workers (MSW), Counselors (master's or doctorate)."
+      ],
+      "category": "Treatments",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 182,
+      "term": "Psychodynamic Psychotherapy",
+      "definitions": [
+        "Makes the unconscious conscious through free association. Therapist as blank slate. Modern versions vary in emphasis."
+      ],
+      "category": "Treatments",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 183,
+      "term": "Interpersonal Psychotherapy (IPT)",
+      "definitions": [
+        "Psychodynamic-rooted therapy focusing on grief, role disputes, role transitions, and interpersonal deficits."
+      ],
+      "category": "Treatments",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 184,
+      "term": "Person-Centered Therapy (Carl Rogers)",
+      "definitions": [
+        "Humanistic therapy emphasizing congruence, empathy, and unconditional positive regard."
+      ],
+      "category": "Treatments",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 185,
+      "term": "Gestalt Therapy (Fritz Perls)",
+      "definitions": [
+        "Existential therapy focusing on the here-and-now experience rather than past or future."
+      ],
+      "category": "Treatments",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 186,
+      "term": "Behavior Therapy",
+      "definitions": [
+        "Changes behaviors learned through classical and operant conditioning. Uses token economies, reduced reinforcement, punishment, and exposure."
+      ],
+      "category": "Treatments",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 187,
+      "term": "Token Economies",
+      "definitions": [
+        "Behavioral therapy using operant conditioning — patients earn tokens for desired behaviors exchangeable for rewards."
+      ],
+      "category": "Treatments",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 188,
+      "term": "Exposure Therapy",
+      "definitions": [
+        "Reduces fear through habituation and extinction by repeated contact with feared stimuli — extinguishing the conditioned response."
+      ],
+      "category": "Treatments",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 189,
+      "term": "Cognitive Therapy / Cognitive Restructuring",
+      "definitions": [
+        "Changes unhelpful thoughts, beliefs, and schemas by identifying and restructuring distorted cognitions."
+      ],
+      "category": "Treatments",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 190,
+      "term": "CBT (Cognitive Behavioral Therapy)",
+      "definitions": [
+        "Problem-focused, action-oriented, transparent. Explicit goals with between-session action items. Most empirical support for depression, OCD, PTSD, anxiety, insomnia."
+      ],
+      "category": "Treatments",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 191,
+      "term": "DBT (Dialectical Behavior Therapy)",
+      "definitions": [
+        "Third-wave CBT emphasizing mindfulness-based cognitive strategies alongside behavioral techniques."
+      ],
+      "category": "Treatments",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 192,
+      "term": "ACT (Acceptance and Commitment Therapy)",
+      "definitions": [
+        "Third-wave CBT emphasizing mindfulness, acceptance, and commitment to value-driven action."
+      ],
+      "category": "Treatments",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 193,
+      "term": "Group / Family / Couple Therapy",
+      "definitions": [
+        "Requires change from all parties. Family therapy especially helpful for adolescents with eating disorders and externalizing problems."
+      ],
+      "category": "Treatments",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 194,
+      "term": "Typical Antipsychotics",
+      "definitions": [
+        "Block dopamine receptors. Address positive symptoms (mesolimbic overactivity) but not negative symptoms (mesocortical underactivity)."
+      ],
+      "category": "Treatments",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 195,
+      "term": "Atypical Antipsychotics",
+      "definitions": [
+        "Affect both dopamine and serotonin. Help with both positive and negative symptoms."
+      ],
+      "category": "Treatments",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 196,
+      "term": "Mesolimbic vs. Mesocortical Pathways",
+      "definitions": [
+        "Mesolimbic dopamine overactivity causes positive symptoms. Mesocortical dopamine underactivity causes negative symptoms."
+      ],
+      "category": "Treatments",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 197,
+      "term": "Benzodiazepines",
+      "definitions": [
+        "GABA agonists for anxiety (Valium, Xanax). Habit-forming; tolerance and withdrawal; dangerous with alcohol."
+      ],
+      "category": "Treatments",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 198,
+      "term": "Buspirone (Buspar)",
+      "definitions": [
+        "Serotonin receptor agonist used for GAD. Not habit-forming like benzodiazepines."
+      ],
+      "category": "Treatments",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 199,
+      "term": "MAOIs",
+      "definitions": [
+        "First class of antidepressants. Prevent MAO from breaking down norepinephrine, serotonin, and dopamine."
+      ],
+      "category": "Treatments",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 200,
+      "term": "Tricyclic Antidepressants",
+      "definitions": [
+        "Prevent reuptake of norepinephrine and serotonin. An early class of antidepressants."
+      ],
+      "category": "Treatments",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 201,
+      "term": "SSRIs",
+      "definitions": [
+        "Most commonly used antidepressants. Prevent serotonin reuptake. Slightly more effective than placebo."
+      ],
+      "category": "Treatments",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 202,
+      "term": "SNRIs",
+      "definitions": [
+        "Prevent reuptake of both serotonin and norepinephrine. Example: Effexor/venlafaxine."
+      ],
+      "category": "Treatments",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 203,
+      "term": "Bupropion (Wellbutrin)",
+      "definitions": [
+        "Antidepressant acting on serotonin and dopamine. Good for co-occurring addictive behaviors."
+      ],
+      "category": "Treatments",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 204,
+      "term": "Mood Stabilizers",
+      "definitions": [
+        "Include lithium and valproate. Mechanism not fully understood. Used for bipolar. Side effects include liver and kidney problems. Not safe during pregnancy."
+      ],
+      "category": "Treatments",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 205,
+      "term": "Phototherapy",
+      "definitions": [
+        "Light therapy with some empirical support and no significant side effects."
+      ],
+      "category": "Treatments",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 206,
+      "term": "ECT (Electroconvulsive Therapy)",
+      "definitions": [
+        "Used for severe depression or bipolar disorder. Side effects include short-term memory impairment that usually resolves in 1-2 months."
+      ],
+      "category": "Treatments",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 207,
+      "term": "TMS (Transcranial Magnetic Stimulation)",
+      "definitions": [
+        "Non-invasive brain stimulation treating depression and hallucinations in schizophrenia. Side effects: mild headache, small seizure risk."
+      ],
+      "category": "Treatments",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 208,
+      "term": "Psychosurgery",
+      "definitions": [
+        "Extremely rare. Used for OCD unresponsive to other treatments. Sometimes combined with deep brain stimulation."
+      ],
+      "category": "Treatments",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 209,
+      "term": "Treatment Outcome Studies",
+      "definitions": [
+        "Use control groups and double-blind procedures to address treatment illusions caused by natural improvement, placebo effects, and reconstructive memory."
+      ],
+      "category": "Treatments",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 210,
+      "term": "Best Treatments by Disorder",
+      "definitions": [
+        "Schizophrenia/bipolar: medication superior. Mood/anxiety: medication equals psychotherapy. Depression: CBT equals meds; CBT plus meds is best."
+      ],
+      "category": "Treatments",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 211,
+      "term": "Treatments That Can Harm",
+      "definitions": [
+        "CISD increases PTSD risk. Scared Straight and boot camps worsen conduct problems. DARE increases alcohol and drug use."
+      ],
+      "category": "Treatments",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    }
+  ]
+}
