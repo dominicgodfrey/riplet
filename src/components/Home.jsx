@@ -229,23 +229,27 @@ export default function Home({ subjects, onStart, onCreate, onEdit, onDuplicate,
   }, [subjects]);
 
   function handlePickChapter(subject, chapter) {
-    onStart(subject, chapter, null);
+    // If a session is already in progress for this (subject, chapter), resume
+    // it instead of clobbering it. Use the explicit Resume banner above to be
+    // sure, but a chapter click should never silently destroy progress.
+    const existing = loadSession(subject.id, chapter);
+    onStart(subject, chapter, existing);
   }
 
   function handleResume(session) {
     const subj = subjects.find((s) => s.id === session.subjectId);
     if (!subj) {
       // Subject was deleted — discard the orphaned session.
-      clearSession(session.subjectId);
+      clearSession(session.subjectId, session.chapter);
       setSessions(listSessionsWithSummaries());
       return;
     }
-    const state = loadSession(session.subjectId);
+    const state = loadSession(session.subjectId, session.chapter);
     onStart(subj, session.chapter, state);
   }
 
   function handleDiscardSession(session) {
-    clearSession(session.subjectId);
+    clearSession(session.subjectId, session.chapter);
     setSessions(listSessionsWithSummaries());
   }
 
@@ -287,7 +291,7 @@ export default function Home({ subjects, onStart, onCreate, onEdit, onDuplicate,
             const subj = subjects.find((x) => x.id === s.subjectId);
             return (
               <ResumeBanner
-                key={s.subjectId}
+                key={`${s.subjectId}::${s.chapter}`}
                 session={s}
                 subject={subj}
                 onResume={handleResume}

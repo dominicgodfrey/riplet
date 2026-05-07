@@ -63,12 +63,12 @@ export default function Quiz({ subject, chapter, resumed, onGoHome, onSessionDon
     if (state.view === 'done') return; // session blob cleared on Done; no need to write
     if (persistTimerRef.current) clearTimeout(persistTimerRef.current);
     persistTimerRef.current = setTimeout(() => {
-      persistSession(subject.id, state);
+      persistSession(subject.id, chapter, state);
     }, 200);
     return () => {
       if (persistTimerRef.current) clearTimeout(persistTimerRef.current);
     };
-  }, [state, subject.id]);
+  }, [state, subject.id, chapter]);
 
   // History append on every state.history extension. Tracks last-flushed via
   // ref so we don't double-write on remount or resume.
@@ -84,20 +84,20 @@ export default function Quiz({ subject, chapter, resumed, onGoHome, onSessionDon
   useEffect(() => {
     if (state.view === 'done' && !sessionDoneSignaledRef.current) {
       sessionDoneSignaledRef.current = true;
-      clearSession(subject.id);
-      onSessionDone?.(subject.id);
+      clearSession(subject.id, chapter);
+      onSessionDone?.(subject.id, chapter);
     }
-  }, [state.view, subject.id, onSessionDone]);
+  }, [state.view, subject.id, chapter, onSessionDone]);
 
   // ------------------------------------------------------------- handlers
   const goHome = useCallback(() => {
     // Flush any pending debounced write before unmount.
     if (persistTimerRef.current) clearTimeout(persistTimerRef.current);
     if (state.view !== 'done') {
-      persistSession(subject.id, state);
+      persistSession(subject.id, chapter, state);
     }
     onGoHome?.();
-  }, [state, subject.id, onGoHome]);
+  }, [state, subject.id, chapter, onGoHome]);
 
   const handleAdvance = useCallback(() => {
     dispatch({ type: 'ADVANCE', subject });

@@ -115,9 +115,9 @@ export default function App() {
         chapter={activeChapter}
         resumed={resumedState}
         onGoHome={goHome}
-        onSessionDone={(subjectId) => {
+        onSessionDone={(subjectId, chapter) => {
           // Clear the saved session so the next entry starts fresh.
-          clearSession(subjectId);
+          clearSession(subjectId, chapter);
         }}
       />
     );

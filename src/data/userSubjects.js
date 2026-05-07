@@ -3,6 +3,7 @@
 // touched here — those are read by loadSubjects.js.
 
 import { validateSubject } from './validateSubject.js';
+import { clearAllSessionsForSubject, clearHistory } from '../state/persist.js';
 
 const KEY = 'riplet:userSubjects';
 const SCHEMA_VERSION = 1;
@@ -69,9 +70,9 @@ export function deleteUserSubject(id) {
   if (store.subjects.length !== before) {
     writeStore(store);
   }
-  // Also clear per-subject session and history blobs.
-  localStorage.removeItem(`riplet:subject:${id}:session`);
-  localStorage.removeItem(`riplet:subject:${id}:history`);
+  // Also clear all per-(subject, chapter) session blobs and the history.
+  clearAllSessionsForSubject(id);
+  clearHistory(id);
 }
 
 const SLUG_RE = /[^a-z0-9]+/g;
