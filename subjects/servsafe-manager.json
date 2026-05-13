@@ -1,0 +1,3702 @@
+{
+  "schemaVersion": 1,
+  "id": "servsafe-manager",
+  "name": "ServSafe Manager",
+  "description": "Complete ServSafe Manager certification prep — all terms from the official study set.",
+  "createdAt": "2026-05-13",
+  "updatedAt": "2026-05-13",
+  "source": "bundled",
+  "categoriesOrder": [
+    "Food Safety Basics",
+    "Biological Hazards & Pathogens",
+    "Chemical & Physical Hazards",
+    "Food Defense",
+    "Food Allergens",
+    "Personal Hygiene",
+    "Flow of Food & Temperature Control",
+    "Purchasing & Receiving",
+    "Storage",
+    "Preparation & Cooking",
+    "Holding, Cooling & Reheating",
+    "Serving",
+    "HACCP & Active Management",
+    "Facilities & Equipment",
+    "Cleaning & Sanitizing",
+    "Pest Control",
+    "Government & Regulations"
+  ],
+  "terms": [
+    {
+      "id": 1,
+      "term": "foodborne illness",
+      "definitions": [
+        "A disease transmitted to people by food."
+      ],
+      "category": "Food Safety Basics",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 2,
+      "term": "An illness is considered an outbreak when...",
+      "definitions": [
+        "At least 2 people have the same symptoms after eating the same food; an investigation is conducted by state and local regulatory authorities; outbreak is confirmed by a laboratory analysis."
+      ],
+      "category": "Food Safety Basics",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 3,
+      "term": "How many people get sick from unsafe foods a year?",
+      "definitions": [
+        "Millions."
+      ],
+      "category": "Food Safety Basics",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 4,
+      "term": "Challenge 1: Time",
+      "definitions": [
+        "Pressure to work quickly can make it hard to take the time to follow food safety practices."
+      ],
+      "category": "Food Safety Basics",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 5,
+      "term": "Challenge 2: Language and Culture",
+      "definitions": [
+        "Your staff may speak a different language than you do. This can make it difficult to communicate. Cultural differences can also influence how food handlers view food safety."
+      ],
+      "category": "Food Safety Basics",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 6,
+      "term": "Challenge 3: Literacy and Education",
+      "definitions": [
+        "Staff often have different levels of education. This makes it more challenging to teach them food safety."
+      ],
+      "category": "Food Safety Basics",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 7,
+      "term": "Challenge 4: Pathogens",
+      "definitions": [
+        "Illness-causing microorganisms are more frequently found on types of food that once were considered safe."
+      ],
+      "category": "Food Safety Basics",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 8,
+      "term": "Challenge 5: Unapproved Suppliers",
+      "definitions": [
+        "Food that is received from suppliers that are not practicing food safety can cause a foodborne-illness outbreak."
+      ],
+      "category": "Food Safety Basics",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 9,
+      "term": "Challenge 6: High-Risk Customers",
+      "definitions": [
+        "The number of customers at high risk for getting a foodborne illness is increasing. An example of this is the growing elderly population."
+      ],
+      "category": "Food Safety Basics",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 10,
+      "term": "Challenge 7: Staff Turnover",
+      "definitions": [
+        "Training new staff leaves less time for food safety training."
+      ],
+      "category": "Food Safety Basics",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 11,
+      "term": "What is the cost of foodborne illnesses?",
+      "definitions": [
+        "One outbreak can cost an operation thousands of dollars, and it can result in closure."
+      ],
+      "category": "Food Safety Basics",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 12,
+      "term": "What are the costs of foodborne illnesses to an operation?",
+      "definitions": [
+        "Loss of customers and sales; loss of reputation; negative media exposure; lowered staff morale; lawsuits and legal fees; staff missing work; increased insurance premiums; staff retraining."
+      ],
+      "category": "Food Safety Basics",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 13,
+      "term": "What are the costs of foodborne illnesses to the victim?",
+      "definitions": [
+        "Lost work; medical costs and long-term disability; death."
+      ],
+      "category": "Food Safety Basics",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 14,
+      "term": "What is unsafe food usually the result of?",
+      "definitions": [
+        "Contamination — the presence of harmful substances in food."
+      ],
+      "category": "Food Safety Basics",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 15,
+      "term": "What is a way to prevent foodborne illnesses?",
+      "definitions": [
+        "Recognize the contaminants that can make food unsafe: pathogens, chemicals, physical objects, and certain unsafe practices in your operation."
+      ],
+      "category": "Food Safety Basics",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 16,
+      "term": "How many categories are contaminants divided into?",
+      "definitions": [
+        "3"
+      ],
+      "category": "Food Safety Basics",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 17,
+      "term": "What is the first category of contaminants?",
+      "definitions": [
+        "Biological — pathogens are the greatest threat to food safety. They include certain viruses, parasites, fungi, and bacteria. Some plants, mushrooms, and seafood that carry harmful toxins are also included. This category is responsible for most foodborne illnesses."
+      ],
+      "category": "Food Safety Basics",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 18,
+      "term": "What is the second category of contaminants?",
+      "definitions": [
+        "Chemical — foodservice chemicals can contaminate food if they are used incorrectly. Includes cleaners, sanitizers, and polishes."
+      ],
+      "category": "Food Safety Basics",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 19,
+      "term": "What is the third category of contaminants?",
+      "definitions": [
+        "Physical — foreign objects such as metal shavings, staples, bandages, glass, dirt, and bag ties can get into food. Naturally occurring objects like fish bones are also included."
+      ],
+      "category": "Food Safety Basics",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 20,
+      "term": "What are the five most common food-handling risk factors that can cause a foodborne illness?",
+      "definitions": [
+        "1. Purchasing food from unsafe sources; 2. Failing to cook food correctly; 3. Holding food at incorrect temperatures; 4. Using contaminated equipment; 5. Practicing poor personal hygiene."
+      ],
+      "category": "Food Safety Basics",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 21,
+      "term": "Risk factor 1: Time-temperature abuse",
+      "definitions": [
+        "Food has been time-temperature abused when it has stayed too long at temperatures good for pathogen growth. Happens when: food is not held or stored at correct temperatures; food is not cooked or reheated enough to kill pathogens; food is not cooled correctly."
+      ],
+      "category": "Food Safety Basics",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 22,
+      "term": "Risk factor 2: Cross-contamination",
+      "definitions": [
+        "Pathogens can be transferred from one surface to another. Ways include: contaminated ingredients added to food that receives no further cooking; ready-to-eat food touches contaminated surfaces; contaminated food drips onto cooked food; food handler touches contaminated food then ready-to-eat food; contaminated cleaning cloths touch food-contact surfaces."
+      ],
+      "category": "Food Safety Basics",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 23,
+      "term": "Risk factor 3: Poor personal hygiene",
+      "definitions": [
+        "Food handlers cause illness when they: fail to wash hands correctly after using the restroom; cough or sneeze on food; touch or scratch wounds then touch food; work while sick."
+      ],
+      "category": "Food Safety Basics",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 24,
+      "term": "Risk factor 4: Poor cleaning and sanitizing",
+      "definitions": [
+        "Pathogens spread to food when: equipment and utensils are not washed, rinsed, and sanitized between uses; food-contact surfaces are wiped clean rather than washed, rinsed, and sanitized; wiping cloths not stored in sanitizer solution between uses; sanitizing solutions not at required level."
+      ],
+      "category": "Food Safety Basics",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 25,
+      "term": "What is TCS food?",
+      "definitions": [
+        "Food requiring time and temperature control to limit growth of pathogens."
+      ],
+      "category": "Food Safety Basics",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 26,
+      "term": "What foods are categorized as TCS food?",
+      "definitions": [
+        "Milk and dairy products; shell eggs (except those treated to eliminate nontyphoidal Salmonella); meat (beef, pork, lamb); poultry; fish; shellfish and crustaceans; baked potatoes; heat-treated plant food (cooked rice, beans, vegetables); tofu or other soy protein; synthetic ingredients such as textured soy protein; sprouts and sprout seeds; sliced melons; cut tomatoes; cut leafy greens; untreated garlic-and-oil mixtures."
+      ],
+      "category": "Food Safety Basics",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 27,
+      "term": "What food also needs careful handling to prevent contamination?",
+      "definitions": [
+        "Ready-to-eat food — food that can be eaten without further preparation, washing, or cooking. Includes cooked food, washed fruit/vegetables (whole and cut), deli meat, bakery items, sugar, spices, and seasonings."
+      ],
+      "category": "Food Safety Basics",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 28,
+      "term": "High-risk group 1: Elderly people",
+      "definitions": [
+        "People's immune systems weaken with age, making them more susceptible to foodborne illness."
+      ],
+      "category": "Food Safety Basics",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 29,
+      "term": "High-risk group 2: Preschool-age children",
+      "definitions": [
+        "Very young children have not built up strong immune systems."
+      ],
+      "category": "Food Safety Basics",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 30,
+      "term": "High-risk group 3: People with compromised immune systems",
+      "definitions": [
+        "People with cancer or on chemotherapy; people with HIV/AIDS; transplant recipients; people taking certain medications."
+      ],
+      "category": "Food Safety Basics",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 31,
+      "term": "Training and Monitoring",
+      "definitions": [
+        "Staff should be trained when first hired and on an ongoing basis. Staff need general food safety knowledge and knowledge on specific tasks. Retrained regularly; document when a food handler completes training. Once trained, monitor them."
+      ],
+      "category": "Government & Regulations",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 32,
+      "term": "Government agencies helping with food safety",
+      "definitions": [
+        "The FDA and USDA inspect food and perform other critical duties. State and local regulatory authorities create regulations and inspect operations. Agencies such as the CDC and PHS help as well."
+      ],
+      "category": "Government & Regulations",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 33,
+      "term": "FDA Role",
+      "definitions": [
+        "Inspects all food except meat, poultry, and eggs; regulates food transported across state lines; issues a Food Code (recommendations for food safety regulations for city, county, state, and tribal agencies); regulates foodservice for restaurants, retail stores, vending operations, schools, day care centers, hospitals, and nursing homes; provides technical support and training."
+      ],
+      "category": "Government & Regulations",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 34,
+      "term": "USDA role",
+      "definitions": [
+        "Regulates and inspects meat, poultry, and eggs; regulates food that crosses state boundaries or involves more than one state."
+      ],
+      "category": "Government & Regulations",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 35,
+      "term": "CDC and PHS role",
+      "definitions": [
+        "Assist FDA, USDA, and state and local health departments; conduct research into the causes of foodborne-illness outbreaks; assist in investigating outbreaks."
+      ],
+      "category": "Government & Regulations",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 36,
+      "term": "State and local regulatory authorities",
+      "definitions": [
+        "Write or adopt code that regulates retail and foodservice operations (may differ from Food Code). Responsibilities: inspecting operations; enforcing regulations; investigating complaints and illnesses; issuing licenses and permits; approving construction; reviewing and approving HACCP plans."
+      ],
+      "category": "Government & Regulations",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 37,
+      "term": "What is a contaminant?",
+      "definitions": [
+        "The presence of harmful substances in food. Can be biological, chemical, or physical. Most cause foodborne illnesses while others result in physical injury."
+      ],
+      "category": "Food Safety Basics",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 38,
+      "term": "Where do contaminants come from?",
+      "definitions": [
+        "Many are found in the animals we use for food; air, contaminated water, and dirt; some occur naturally in food (like bones in fish)."
+      ],
+      "category": "Food Safety Basics",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 39,
+      "term": "How does food become contaminated?",
+      "definitions": [
+        "Usually accidentally — most contaminants get into food and onto food-contact surfaces because of the way people handle it."
+      ],
+      "category": "Food Safety Basics",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 40,
+      "term": "What is the fecal-oral route of contamination?",
+      "definitions": [
+        "When food handlers who don't wash their hands after using the restroom contaminate food and surfaces with feces from their fingers. Once the contaminated food is eaten, a foodborne illness may result."
+      ],
+      "category": "Food Safety Basics",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 41,
+      "term": "How do food handlers pass contaminants when in contact with an ill person?",
+      "definitions": [
+        "From person to person; through sneezing or vomiting onto food or food-contact surfaces; from touching dirty food-contact surfaces and equipment, then touching food."
+      ],
+      "category": "Food Safety Basics",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 42,
+      "term": "How can simple mistakes result in contamination?",
+      "definitions": [
+        "Allowing ready-to-eat food to touch surfaces that came in contact with raw meat, seafood, or poultry; storing food or cleaning produce incorrectly; failure to spot signs of pests (pests are a major source of disease)."
+      ],
+      "category": "Food Safety Basics",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 43,
+      "term": "What are microorganisms?",
+      "definitions": [
+        "Small, living organisms that can be seen only through a microscope."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 44,
+      "term": "What are pathogens?",
+      "definitions": [
+        "Harmful microorganisms that make you sick when you eat them or produce poisons (toxins) that make you sick."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 45,
+      "term": "What is the first step to preventing foodborne-illness outbreaks?",
+      "definitions": [
+        "Understanding biological contaminants."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 46,
+      "term": "What are the four types of pathogens?",
+      "definitions": [
+        "Bacteria, viruses, parasites, and fungi (includes mold and yeast)."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 47,
+      "term": "How many pathogens can cause a foodborne illness?",
+      "definitions": [
+        "Over 40 different kinds of bacteria, viruses, parasites, and molds can occur in food and cause a foodborne illness."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 48,
+      "term": "What is the Big Six?",
+      "definitions": [
+        "The 6 pathogens singled out by the FDA for being highly contagious and able to cause severe illness."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 49,
+      "term": "Which 6 pathogens are in the Big Six?",
+      "definitions": [
+        "Shigella spp.; Salmonella Typhi; Nontyphoidal Salmonella (NTS); Shiga toxin-producing Escherichia coli (STEC); Hepatitis A; Norovirus."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 50,
+      "term": "2 Toxins from Fish",
+      "definitions": [
+        "Ciguatoxin: from grouper, barracuda, amberjack, snapper. Histamine: from tuna, bonito, mackerel, mahimahi."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 51,
+      "term": "Symptoms of toxins from fish",
+      "definitions": [
+        "Immediate reaction: reversal of hot and cold sensations, reddening of face and neck, sweating, headache, burning sensation in mouth, nausea, vomiting, tingling, joint and muscle pain."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 52,
+      "term": "Parasite: Giardia duodenalis",
+      "definitions": [
+        "Parasite found in the feces of infected people. Incorrectly treated water and produce are commonly linked foods. Symptoms: fever, diarrhea, abdominal cramps, nausea."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 53,
+      "term": "What are the common symptoms of a foodborne illness?",
+      "definitions": [
+        "Diarrhea; vomiting; fever; dizziness; nausea; abdominal cramps; jaundice (yellowing of the skin and eyes)."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 54,
+      "term": "What is the onset time of a foodborne illness?",
+      "definitions": [
+        "How quickly symptoms appear. Depends on the type of illness; can range from 30 minutes to six weeks. Severity can range from mild diarrhea to death."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 55,
+      "term": "Basic characteristics of bacteria that cause foodborne illnesses",
+      "definitions": [
+        "Location: found almost everywhere including our bodies. Detection: can't be seen, smelled, or tasted. Growth: if FAT TOM conditions are right, bacteria will grow rapidly. Prevention: control time and temperature."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 56,
+      "term": "What is FAT TOM?",
+      "definitions": [
+        "An acronym for all the conditions bacteria need to grow: Food, Acidity, Temperature, Time, Oxygen, Moisture."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 57,
+      "term": "FAT TOM — F: Food",
+      "definitions": [
+        "Most bacteria need nutrients to survive. TCS food supports the growth of bacteria better than other types of food."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 58,
+      "term": "FAT TOM — A: Acidity",
+      "definitions": [
+        "Bacteria grow best in food that contains little or no acid — food that is neutral or slightly acidic. (14 is highly alkaline on the pH scale.)"
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 59,
+      "term": "FAT TOM — T: Temperature",
+      "definitions": [
+        "Bacteria grow rapidly between 41°F (5°C) and 135°F (57°C), most rapidly between 70°F (21°C) and 125°F (52°C). Growth is limited when food is held above or below the temperature danger zone."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 60,
+      "term": "FAT TOM — T: Time",
+      "definitions": [
+        "The more time bacteria spend in the temperature danger zone, the more opportunity they have to grow to unsafe levels."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 61,
+      "term": "FAT TOM — O: Oxygen",
+      "definitions": [
+        "Some bacteria need oxygen to grow; others grow when oxygen isn't present."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 62,
+      "term": "FAT TOM — M: Moisture",
+      "definitions": [
+        "Bacteria grow well in food with high levels of moisture. The water activity (aw) scale ranges from 0.0–1.0. The higher the value, the more available moisture in the food."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 63,
+      "term": "What is the temperature danger zone?",
+      "definitions": [
+        "The temperature range of 41°F (5°C) to 135°F (57°C) where bacteria rapidly grow."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 64,
+      "term": "What is water activity?",
+      "definitions": [
+        "The amount of moisture available in food for bacteria growth, measured on the aw scale (0.0–1.0)."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 65,
+      "term": "Which four bacteria has the FDA identified as highly contagious and able to cause severe illness?",
+      "definitions": [
+        "Salmonella Typhi; Nontyphoidal Salmonella (NTS); Shigella spp.; Shiga toxin-producing E. coli (STEC). Food handlers with illnesses from these bacteria may NEVER work while sick."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 66,
+      "term": "Salmonella Typhi — Source",
+      "definitions": [
+        "Lives only in humans. People with Typhoid Fever carry the bacteria in their bloodstream and intestinal tract. Eating a small amount can make people sick. Bacteria are in feces for weeks after symptoms end."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 67,
+      "term": "Salmonella Typhi — Linked foods",
+      "definitions": [
+        "Ready-to-eat food; beverages."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 68,
+      "term": "Salmonella Typhi — Prevention",
+      "definitions": [
+        "Exclude food handlers diagnosed with Salmonella Typhi from the operation; wash hands; cook food to minimum internal temperatures."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 69,
+      "term": "Nontyphoidal Salmonella — Source",
+      "definitions": [
+        "Many farm animals carry nontyphoidal Salmonella naturally. Eating a small amount can make people sick. Bacteria often stay in feces for weeks after symptoms end."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 70,
+      "term": "Nontyphoidal Salmonella — Linked foods",
+      "definitions": [
+        "Poultry and eggs; meat; milk and dairy products; produce (tomatoes, peppers, cantaloupes)."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 71,
+      "term": "Nontyphoidal Salmonella — Prevention",
+      "definitions": [
+        "Cook poultry and eggs to minimum internal temperature; prevent cross-contamination between poultry and ready-to-eat food; keep sick food handlers out of the operation."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 72,
+      "term": "Shigella spp. — Source",
+      "definitions": [
+        "Found in feces of humans with illness. Most cases occur when people eat or drink contaminated food or water. Flies can transfer bacteria from feces to food. Eating a small amount can make people sick."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 73,
+      "term": "Shigella spp. — Linked foods",
+      "definitions": [
+        "Food easily contaminated by hands, such as salads containing TCS food (potato, tuna, shrimp, macaroni, chicken); food that has made contact with contaminated water (produce)."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 74,
+      "term": "Shigella spp. — Prevention",
+      "definitions": [
+        "Exclude sick people from the operation; wash hands; control flies inside and outside."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 75,
+      "term": "E. coli (STEC) — Source",
+      "definitions": [
+        "Found in the intestines of cattle and infected people. Can contaminate meat during slaughtering. Eating a small amount makes people sick; produces toxins in intestines. Bacteria are in feces for weeks after symptoms end."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 76,
+      "term": "E. coli (STEC) — Linked foods",
+      "definitions": [
+        "Ground beef (raw and undercooked); contaminated produce."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 77,
+      "term": "E. coli (STEC) — Prevention",
+      "definitions": [
+        "Exclude sick people; cook food to minimum internal temperatures; purchase produce from approved, reputable suppliers; prevent cross-contamination between raw meat and ready-to-eat food."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 78,
+      "term": "Basic characteristics of viruses",
+      "definitions": [
+        "Location: carried by humans and animals; require living host to grow; don't grow in food but can be transferred through it. Sources: food, water, or contaminated surfaces; illnesses occur through fecal-oral routes. Destruction: not destroyed by normal cooking temperatures; good personal hygiene is critical."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 79,
+      "term": "Which 2 viruses did the FDA identify as highly contagious and causing severe illness?",
+      "definitions": [
+        "Hepatitis A and Norovirus. Food handlers diagnosed with these viruses must not work while sick."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 80,
+      "term": "Hepatitis A — Source",
+      "definitions": [
+        "Mainly found in infected people's feces. Contaminates water and many types of food. Transfers to food when food handlers touch food or equipment with fingers that have feces on them. Cooking doesn't destroy the virus. Infected person may not show symptoms for weeks but is still very infectious."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 81,
+      "term": "Hepatitis A — Linked foods",
+      "definitions": [
+        "Commonly linked to ready-to-eat food; shellfish from contaminated water."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 82,
+      "term": "Hepatitis A — Prevention",
+      "definitions": [
+        "Exclude sick people (with disease and jaundice); wash hands; avoid bare-hand contact with ready-to-eat food; purchase shellfish from approved, reputable suppliers."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 83,
+      "term": "Norovirus — Source",
+      "definitions": [
+        "Transfers to food when infected food handlers touch food or equipment with feces on fingers. Eating a small amount makes people sick. Person becomes contagious a few hours after eating the virus. Often in feces for days after symptoms end."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 84,
+      "term": "Norovirus — Linked foods",
+      "definitions": [
+        "Commonly linked to ready-to-eat food; shellfish from contaminated water."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 85,
+      "term": "Norovirus — Prevention",
+      "definitions": [
+        "Exclude sick people; wash hands; avoid bare-hand contact with ready-to-eat food; purchase shellfish from approved, reputable suppliers."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 86,
+      "term": "Basic characteristics of parasites",
+      "definitions": [
+        "Location: need a host to live and reproduce. Sources: commonly associated with seafood, wild game, and food processed with contaminated water (produce). Prevention: purchase food from approved suppliers; cook food to required minimum temperatures; raw or undercooked fish that will be served must be correctly frozen by the manufacturer."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 87,
+      "term": "Fungi",
+      "definitions": [
+        "Include yeasts, molds, and mushrooms. Some molds and mushrooms produce toxins that cause foodborne illness. Throw out moldy food that doesn't have mold as a natural part of it. Purchase all mushrooms from approved, reputable suppliers."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 88,
+      "term": "Biological toxins — Origin",
+      "definitions": [
+        "Some are naturally associated with certain plants, mushrooms, seafood, and fish. Some are made by pathogens on fish when time-temperature abused (tuna, bonito, mackerel, mahimahi — histamine). Ciguatera toxin from barracuda, snapper, grouper, amberjack. Shellfish become contaminated when eating marine algae that carry a toxin."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 89,
+      "term": "Biological toxins — Symptoms",
+      "definitions": [
+        "Many illnesses come from eating seafood toxins. Generally, illness occurs within minutes of eating the toxin. Symptoms include diarrhea, vomiting, tingling in extremities, reversal of hot and cold sensations, flushing of face, trouble breathing, burning in mouth, heart palpitations, and hives."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 90,
+      "term": "Biological toxins — Prevention",
+      "definitions": [
+        "Cannot be destroyed by cooking or freezing. Purchase plants, mushrooms, and seafood from approved, reputable suppliers. Control time and temperature when handling raw fish."
+      ],
+      "category": "Biological Hazards & Pathogens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 91,
+      "term": "Chemical contaminants — Sources",
+      "definitions": [
+        "Can contaminate food if used or stored incorrectly. Risks include cleaners, sanitizers, polishes, machine lubricants, pesticides, deodorizers, first-aid products, and health and beauty products (hand lotions, hair spray). Certain kitchenware and equipment made from pewter, copper, zinc, or some painted pottery. Non-food-grade materials can contaminate food (especially when acidic food is held in them)."
+      ],
+      "category": "Chemical & Physical Hazards",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 92,
+      "term": "Chemical contaminants — Symptoms",
+      "definitions": [
+        "Most illnesses occur within minutes. Usually vomiting and diarrhea. If illness is suspected, call emergency number and Poison Control, and consult the Material Safety Data Sheet (MSDS)."
+      ],
+      "category": "Chemical & Physical Hazards",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 93,
+      "term": "Chemical contaminants — Prevention",
+      "definitions": [
+        "Chemicals must be approved and necessary for maintenance. Purchase from approved suppliers. Store away from prep, food-storage, and service areas. Use only for intended use and follow manufacturer's directions. Handle food with foodservice equipment. Keep labels readable. Keep MSDS current and accessible to staff. Follow manufacturer's directions and regulatory requirements when disposing of chemicals."
+      ],
+      "category": "Chemical & Physical Hazards",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 94,
+      "term": "Physical contaminants — Sources",
+      "definitions": [
+        "Metal shavings from cans, wood, fingernails, staples, bandages, glass, jewelry, insects, and dirt. Also natural items like fruit pits and bones."
+      ],
+      "category": "Chemical & Physical Hazards",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 95,
+      "term": "Physical contaminants — Symptoms",
+      "definitions": [
+        "Mild to fatal injuries are possible, including cuts, dental damage, and choking. Bleeding and pain are the most outward symptoms."
+      ],
+      "category": "Chemical & Physical Hazards",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 96,
+      "term": "Physical contaminants — Prevention",
+      "definitions": [
+        "Purchase food from approved, reputable suppliers; closely inspect food; make sure food handlers practice good personal hygiene."
+      ],
+      "category": "Chemical & Physical Hazards",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 97,
+      "term": "What groups may want to try to contaminate your food?",
+      "definitions": [
+        "Terrorists or activists; disgruntled current or former staff; vendors; competitors."
+      ],
+      "category": "Food Defense",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 98,
+      "term": "What is ALERT?",
+      "definitions": [
+        "A food defense program that helps you identify the points in your operation where food is at risk."
+      ],
+      "category": "Food Defense",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 99,
+      "term": "ALERT — A: Assure",
+      "definitions": [
+        "Make sure products you receive are from safe sources. Supervise product deliveries; use approved suppliers who practice food defense; request that delivery vehicles are locked or sealed."
+      ],
+      "category": "Food Defense",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 100,
+      "term": "ALERT — L: Look",
+      "definitions": [
+        "Monitor the security of products in the facility. Limit access to prep and storage areas; create a system for handling damaged products; store chemicals in a secure location; train staff to spot food defense threats."
+      ],
+      "category": "Food Defense",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 101,
+      "term": "ALERT — E: Employees",
+      "definitions": [
+        "Know who is in your facility. Limit access to prep and storage areas; identify all visitors and verify credentials; conduct background checks on staff."
+      ],
+      "category": "Food Defense",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 102,
+      "term": "ALERT — R: Reports",
+      "definitions": [
+        "Keep information relayed to food defense accessible: receiving logs; office files and documents; staff files; random food defense self-inspections."
+      ],
+      "category": "Food Defense",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 103,
+      "term": "ALERT — T: Threat",
+      "definitions": [
+        "Identify what you will do and who you will contact if there is suspicious activity or a threat. Hold any product you suspect is contaminated; contact your regulatory authority immediately; maintain an emergency contact list."
+      ],
+      "category": "Food Defense",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 104,
+      "term": "Responding to a Foodborne-Illness outbreak",
+      "definitions": [
+        "Gather info (contact info, food eaten, symptoms, when sick); notify authorities (contact local regulatory if outbreak suspected); segregate product (label Do Not Use and Do Not Discard); document info (product description, production date, lot number, sell-by date, pack size); identify staff (interview and sample staff immediately); cooperate with authorities (provide temperature logs, HACCP documents, staff files); review food handling procedures."
+      ],
+      "category": "Food Defense",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 105,
+      "term": "What is a food allergen?",
+      "definitions": [
+        "A protein in a food or ingredient that some people are sensitive to. It is a natural occurrence."
+      ],
+      "category": "Food Allergens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 106,
+      "term": "What are the allergy symptoms?",
+      "definitions": [
+        "Nausea; wheezing or shortness of breath; hives or itchy rashes; swelling of face, eyes, hands, or feet; vomiting and/or diarrhea; abdominal pain. Call emergency number if customers have a severe allergic reaction."
+      ],
+      "category": "Food Allergens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 107,
+      "term": "What is anaphylaxis?",
+      "definitions": [
+        "A severe allergic reaction that can lead to death."
+      ],
+      "category": "Food Allergens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 108,
+      "term": "What is the Big Eight?",
+      "definitions": [
+        "Foods that account for 90% of allergic reactions: milk; eggs; fish (bass, flounder, cod); wheat; soy; peanuts; crustacean shellfish (crab, lobster, shrimp); tree nuts (walnuts and pecans)."
+      ],
+      "category": "Food Allergens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 109,
+      "term": "How many Americans have a food allergy and how many result in hospitalization?",
+      "definitions": [
+        "15 million Americans have a food allergy; 200,000 result in hospitalization each year."
+      ],
+      "category": "Food Allergens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 110,
+      "term": "How do food labels help with allergies?",
+      "definitions": [
+        "They identify allergens present in the operation's food items."
+      ],
+      "category": "Food Allergens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 111,
+      "term": "What do staff do when customers are ordering (allergens)?",
+      "definitions": [
+        "Describe the dish (sauces, marinades, and garnishes often contain allergens); identify ingredients; suggest items without the allergen; clearly indicate or mark the allergen special order; hand-deliver confirming no allergens touched the plate."
+      ],
+      "category": "Food Allergens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 112,
+      "term": "What is cross contact?",
+      "definitions": [
+        "When allergens are transferred from food containing an allergen to the food served to the customer."
+      ],
+      "category": "Food Allergens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 113,
+      "term": "How to Avoid Cross-Contact",
+      "definitions": [
+        "Check recipes and ingredient labels to confirm the allergen isn't present; wash, rinse, and sanitize cookware, utensils, equipment, and food-prep surfaces before prepping; ensure the allergen doesn't touch food, beverages, utensils, equipment, or gloves; wash hands and change gloves before prepping; use separate fryers and cooking oils; label food packaged on-site and name all major allergens on the label."
+      ],
+      "category": "Food Allergens",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 114,
+      "term": "Situations where food handlers can contaminate food",
+      "definitions": [
+        "Having a foodborne illness; having wounds that contain pathogens; sneezing or coughing; having contact with an ill person; touching anything that may contaminate hands without washing them; having symptoms such as diarrhea, vomiting, or jaundice."
+      ],
+      "category": "Personal Hygiene",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 115,
+      "term": "What are carriers?",
+      "definitions": [
+        "People who carry pathogens and infect others without ever getting sick themselves."
+      ],
+      "category": "Personal Hygiene",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 116,
+      "term": "How much Staphylococcus aureus is carried by healthy carriers?",
+      "definitions": [
+        "In the nose of 30 to 50% of healthy adults; on the skin of about 20–35% of healthy adults."
+      ],
+      "category": "Personal Hygiene",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 117,
+      "term": "What actions do food handlers need to avoid?",
+      "definitions": [
+        "Scratching the scalp; running fingers through hair; wiping or touching the nose; rubbing the ear; touching a pimple or infected wound; wearing a dirty uniform; coughing or sneezing into the hand; spitting."
+      ],
+      "category": "Personal Hygiene",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 118,
+      "term": "What good personal hygiene policies should be addressed?",
+      "definitions": [
+        "Hand practices (handwashing, hand care, glove use, preventing bare-hand contact with ready-to-eat food); personal cleanliness; clothing, hair restraints, and jewelry; maintaining good health, covering wounds, and reporting illnesses."
+      ],
+      "category": "Personal Hygiene",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 119,
+      "term": "Manager responsibilities for good personal hygiene",
+      "definitions": [
+        "Creating personal hygiene policies; training food handlers on policies and retraining regularly; modeling correct behavior always; supervising food safety practices always; revising policies when law or science change."
+      ],
+      "category": "Personal Hygiene",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 120,
+      "term": "What is the most important part of personal hygiene?",
+      "definitions": [
+        "Handwashing."
+      ],
+      "category": "Personal Hygiene",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 121,
+      "term": "Where do you wash hands?",
+      "definitions": [
+        "In a sink designated for handwashing. NEVER in sinks designated for food prep, dishwashing, or utility services."
+      ],
+      "category": "Personal Hygiene",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 122,
+      "term": "Steps for washing hands",
+      "definitions": [
+        "1. Wet hands and arms in running water at least 100°F. 2. Apply enough soap to build up a lather. 3. Scrub hands and arms vigorously for 10–15 seconds; clean under fingernails and between fingers. 4. Rinse thoroughly in running warm water. 5. Use paper towel to turn off faucet. 6. Dry with another paper towel or hand dryer. 7. Use paper towel to open door when leaving restroom."
+      ],
+      "category": "Personal Hygiene",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 123,
+      "term": "When to wash hands",
+      "definitions": [
+        "After: using the restroom; handling raw meat, poultry, or seafood (before and after); sneezing, coughing, or using tissue; eating, drinking, smoking, chewing gum or tobacco; handling chemicals; taking out garbage; clearing tables or bussing dirty dishes; touching clothes or apron; handling money; leaving and returning to prep area; handling service or aquatic animals; touching anything else that may contaminate hands."
+      ],
+      "category": "Personal Hygiene",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 124,
+      "term": "What are hand antiseptics?",
+      "definitions": [
+        "Liquids or gels used to lower the number of pathogens on skin. Only use after handwashing — NEVER as a replacement. Wait for it to dry before touching food or equipment."
+      ],
+      "category": "Personal Hygiene",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 125,
+      "term": "Handcare guidelines",
+      "definitions": [
+        "Fingernail length: keep short and clean. False fingernails: DO NOT wear unless single-use gloves are worn. Nail polish: DO NOT wear. Infected wounds or cuts: cover wounds on hand/wrist with impermeable cover and glove; completely cover wounds on arm with impermeable cover; cover wounds elsewhere with dry, tight-fitting bandage."
+      ],
+      "category": "Personal Hygiene",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 126,
+      "term": "How do single-use gloves help keep food safe?",
+      "definitions": [
+        "By creating a barrier between hands and food. Used when handling ready-to-eat food. Exceptions: washing produce, or when ready-to-eat ingredients will be cooked to the required internal temperature."
+      ],
+      "category": "Personal Hygiene",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 127,
+      "term": "Guidelines for buying gloves",
+      "definitions": [
+        "Only approved gloves for foodservice; disposable (single-use only — NEVER wash and reuse); provide multiple sizes; offer latex alternatives for those with latex sensitivity."
+      ],
+      "category": "Personal Hygiene",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 128,
+      "term": "Using gloves guidelines",
+      "definitions": [
+        "Wash hands before putting gloves on; select correct glove size; hold gloves by edge when putting on; avoid touching outside of glove; check for rips and tears after it's on; NEVER blow into gloves; NEVER roll gloves."
+      ],
+      "category": "Personal Hygiene",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 129,
+      "term": "Situations where food handlers must change gloves",
+      "definitions": [
+        "As soon as they become dirty or torn; before beginning a different task; after an interruption like a phone call; after handling raw meat, seafood, or poultry; before handling ready-to-eat food."
+      ],
+      "category": "Personal Hygiene",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 130,
+      "term": "When is it ok to touch food with bare hands?",
+      "definitions": [
+        "NEVER handle ready-to-eat food with bare hands, especially when serving high-risk populations. Exceptions: when food (not raw meat, seafood, or poultry) will be cooked to at least 145°F; or when food containing raw meat, seafood, or poultry will be cooked to the required minimum temperature."
+      ],
+      "category": "Personal Hygiene",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 131,
+      "term": "Staff personal cleanliness",
+      "definitions": [
+        "Pathogens can be found on hair and skin, so food handlers must shower or bathe before work."
+      ],
+      "category": "Personal Hygiene",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 132,
+      "term": "Work attire",
+      "definitions": [
+        "Staff must not have dirty clothes and must follow dress code."
+      ],
+      "category": "Personal Hygiene",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 133,
+      "term": "Work attire guidelines",
+      "definitions": [
+        "Hair restraints: wear a clean hat or other hair and facial hair restraints; DO NOT wear hair accessories or false eyelashes. Clean clothing: wear clean clothing daily; store dirty clothing in nonabsorbent containers or washable laundry bags. Aprons: remove when leaving prep areas; NEVER wipe hands on apron. Jewelry: remove all jewelry."
+      ],
+      "category": "Personal Hygiene",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 134,
+      "term": "When is it bad to eat, drink, smoke, or chew gum or tobacco?",
+      "definitions": [
+        "When prepping or serving food; when working in prep areas; when working in areas used to clean utensils and equipment."
+      ],
+      "category": "Personal Hygiene",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 135,
+      "term": "How can regulatory authorities be shown that sick staff report sick?",
+      "definitions": [
+        "Presenting signed statements in which staff agreed to report illness; providing documentation showing staff completed training; posting signs or providing pocket cards to remind staff to report sicknesses."
+      ],
+      "category": "Personal Hygiene",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 136,
+      "term": "If a food handler has a sore throat and fever",
+      "definitions": [
+        "Restrict worker from working around food. Exclude from operation if serving a high-risk population. Worker can return when they have a written release from a medical practitioner."
+      ],
+      "category": "Personal Hygiene",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 137,
+      "term": "If a worker has vomiting, diarrhea, or jaundice",
+      "definitions": [
+        "Exclude worker from the operation. Vomiting/Diarrhea: cannot return unless has had no symptoms for 24 hrs and has written release from medical practitioner. Jaundice: must be reported to regulatory authority; if had for 7 days or less, must be excluded; must have written release from medical practitioner."
+      ],
+      "category": "Personal Hygiene",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 138,
+      "term": "If a food handler has been diagnosed with a Big Six illness",
+      "definitions": [
+        "Exclude from operation. Work with medical practitioner or regulatory authority to determine if they must be excluded or restricted and when they can return to food duties."
+      ],
+      "category": "Personal Hygiene",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 139,
+      "term": "What is the flow of food?",
+      "definitions": [
+        "The path food takes through your operation: Purchasing → Receiving → Storing → Preparation → Cooking → Holding → Cooling → Reheating → Serving. You are responsible for food safety at every point."
+      ],
+      "category": "Flow of Food & Temperature Control",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 140,
+      "term": "How can you prevent cross-contamination during the flow of food?",
+      "definitions": [
+        "Keep raw and ready-to-eat food away from each other."
+      ],
+      "category": "Flow of Food & Temperature Control",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 141,
+      "term": "Guidelines for keeping raw and ready-to-eat food apart",
+      "definitions": [
+        "Use separate equipment (colored cutting boards and utensils help); clean and sanitize all work surfaces, equipment, and utensils after each task; prep foods at different times and sanitize between tasks; buy prepared food that requires minimal handling."
+      ],
+      "category": "Flow of Food & Temperature Control",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 142,
+      "term": "Situations where food is being temperature abused",
+      "definitions": [
+        "Cooked to the wrong internal temperature; held at the wrong temperature; cooled or reheated incorrectly. If food is held in the temperature danger zone for four or more hours, throw it out."
+      ],
+      "category": "Flow of Food & Temperature Control",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 143,
+      "term": "Policies to avoid time-temperature abuse",
+      "definitions": [
+        "Monitoring: learn which items to check, how often, and by whom. Tools: have correct thermometers, give food handlers their own thermometer, use timers. Time and Temperature Control: have procedures to limit time food spends in the danger zone. Corrective actions: food handlers must know what to do when standards aren't met."
+      ],
+      "category": "Flow of Food & Temperature Control",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 144,
+      "term": "What are the 3 types of commonly used thermometers?",
+      "definitions": [
+        "Bimetallic stemmed thermometers; thermocouples; thermistors."
+      ],
+      "category": "Flow of Food & Temperature Control",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 145,
+      "term": "Bimetallic stemmed thermometers — Range and use",
+      "definitions": [
+        "Measures 0°F–220°F (−18°C–104°C). Useful for checking temperatures during the flow of food."
+      ],
+      "category": "Flow of Food & Temperature Control",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 146,
+      "term": "How do you check temperature with a Bimetallic Stemmed Thermometer?",
+      "definitions": [
+        "Measures temperature through its metal stem. Insert the stem into food up to the dimple (sensing area goes from tip to dimple — useful for large or thick food)."
+      ],
+      "category": "Flow of Food & Temperature Control",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 147,
+      "term": "What features does a Bimetallic Stemmed Thermometer need?",
+      "definitions": [
+        "Calibration nut (adjusts temperature for accuracy); easy-to-read markings; scaled in at least two-degree increments; dimple (mark that shows end of the temperature-sensing area)."
+      ],
+      "category": "Flow of Food & Temperature Control",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 148,
+      "term": "How do thermocouples and thermistors work?",
+      "definitions": [
+        "Measure temperature through a metal probe; digitally displayed; sensing area is on the tip; don't have to be inserted far into food; good for both thick and thin foods."
+      ],
+      "category": "Flow of Food & Temperature Control",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 149,
+      "term": "Types of probes for thermocouples and thermistors",
+      "definitions": [
+        "Immersion probes (check temperature of liquids); surface probes (check temperature of flat cooking equipment); penetration probes (check internal temperature of food); air probes (check temperature inside coolers and ovens)."
+      ],
+      "category": "Flow of Food & Temperature Control",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 150,
+      "term": "What are infrared thermometers?",
+      "definitions": [
+        "Thermometers that measure the temperature of food and equipment surfaces without touching them. Less chance for cross-contamination and damage. Cannot measure air temperature or internal temperature of food."
+      ],
+      "category": "Flow of Food & Temperature Control",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 151,
+      "term": "Guidelines for infrared thermometers",
+      "definitions": [
+        "Distance: hold close but don't touch food. Barriers: remove anything between the thermometer and the food, food package, or equipment. Always follow the manufacturer's guidelines."
+      ],
+      "category": "Flow of Food & Temperature Control",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 152,
+      "term": "What is a maximum registering thermometer?",
+      "definitions": [
+        "Indicates the highest temperature reached during use, for readings that can't be observed further. Works for checking final rinse temperatures of dishwashing machines."
+      ],
+      "category": "Flow of Food & Temperature Control",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 153,
+      "term": "What is a time-temperature indicator?",
+      "definitions": [
+        "Monitors both time and temperature. Tags are attached to packaging. A color change shows time-temperature abuse during shipment or storage."
+      ],
+      "category": "Flow of Food & Temperature Control",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 154,
+      "term": "What are temperature-recording devices?",
+      "definitions": [
+        "Devices that constantly check and record temperatures. Can check during receiving to make sure food was at a safe temperature while being shipped."
+      ],
+      "category": "Flow of Food & Temperature Control",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 155,
+      "term": "General Thermometer Guidelines",
+      "definitions": [
+        "Cleaning and sanitizing: wash, rinse, sanitize, and air dry; clean before and after each use. Calibration: calibrate regularly and before each shift; follow manufacturer's directions. Accuracy: temp must be accurate. Glass thermometers: only use when enclosed in shatterproof case. Checking temp: insert into thickest part; wait for temp to steady; wait at least 15 seconds before recording."
+      ],
+      "category": "Flow of Food & Temperature Control",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 156,
+      "term": "How can you bring only safe food into the operation?",
+      "definitions": [
+        "Purchase all food from approved, reputable suppliers and follow good receiving procedures."
+      ],
+      "category": "Purchasing & Receiving",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 157,
+      "term": "Accepting deliveries guidelines",
+      "definitions": [
+        "Use approved, reputable suppliers who have been inspected and can show their most recent inspection report; meet all applicable local, state, and federal laws; develop a relationship with suppliers; schedule deliveries when staff has enough time to do inspections."
+      ],
+      "category": "Purchasing & Receiving",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 158,
+      "term": "What should suppliers' inspection reports review?",
+      "definitions": [
+        "Receiving and storage; processing; shipping; cleaning and sanitizing; personal hygiene; staff training; recall program; HACCP program or other food safety systems."
+      ],
+      "category": "Purchasing & Receiving",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 159,
+      "term": "How can you make the inspection process go smoothly?",
+      "definitions": [
+        "Keep a receiving log; organize the area in advance; have thermometers, flashlights, pens, and forms ready; accept one delivery at a time; conduct inspections quickly to limit the time food spends in the temperature danger zone."
+      ],
+      "category": "Purchasing & Receiving",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 160,
+      "term": "What are the conditions for after-hours deliveries?",
+      "definitions": [
+        "Acceptable only if the operation can confirm the delivery area is secure and that the delivery has not been tampered with."
+      ],
+      "category": "Purchasing & Receiving",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 161,
+      "term": "When should you reject an item?",
+      "definitions": [
+        "When there is evidence of time-temperature abuse; signs of pests; damaged packaging (dirty, moldy, broken seals, holes, tears, punctures, crushed, or dented); food has passed its use-by or expiration date; or product is from an unapproved source."
+      ],
+      "category": "Purchasing & Receiving",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 162,
+      "term": "What should you do if you receive a recalled product?",
+      "definitions": [
+        "Remove the recalled item from inventory immediately; separate it from other food; label it \"Do Not Use\" or \"Do Not Discard\"; refer to the recall notice or contact the regulatory authority for guidance on what to do with it."
+      ],
+      "category": "Purchasing & Receiving",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 163,
+      "term": "How do you check the temperature of meat, poultry, and seafood?",
+      "definitions": [
+        "Insert the thermometer into the thickest part of the product (usually the center). For thin items, fold the product and insert the probe from the side."
+      ],
+      "category": "Purchasing & Receiving",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 164,
+      "term": "How do you check the temperature of RTE products?",
+      "definitions": [
+        "Open the package and insert the thermometer stem or probe into the food, or place it between two packages."
+      ],
+      "category": "Purchasing & Receiving",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 165,
+      "term": "What are the delivery temperature criteria for TCS food?",
+      "definitions": [
+        "Refrigerated TCS food: 41°F (5°C) or lower. Milk: 45°F (7°C) or lower (cool to 41°F within 4 hours). Shell eggs: 45°F (7°C) or lower. Live shellfish: air temp 45°F (7°C) or lower, internal temp no greater than 50°F (10°C). Shucked shellfish: 45°F (7°C) or lower. Fish: 41°F (5°C) or lower. Hot TCS food: 135°F (57°C) or higher."
+      ],
+      "category": "Purchasing & Receiving",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 166,
+      "term": "When should you reject frozen foods?",
+      "definitions": [
+        "When they have large ice crystals or frozen liquid on or around the product (indicates it thawed and was refrozen); when packaging is damaged; when products show water damage or discoloration."
+      ],
+      "category": "Purchasing & Receiving",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 167,
+      "term": "What are the packaging requirements for food you receive?",
+      "definitions": [
+        "Packaging must be intact and clean. Reject food if packaging is dirty, moldy, has broken seals, holes, tears, punctures, is crushed or dented. Never accept cans that are swollen, leaking, or heavily rusted."
+      ],
+      "category": "Purchasing & Receiving",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 168,
+      "term": "What documentation should accompany shellfish and certain fish deliveries?",
+      "definitions": [
+        "Shellfish: ID tags must stay with the container until empty; tags must be kept on file for 90 days after the container is empty. Fish served raw or undercooked: must have records showing it was correctly frozen by the supplier."
+      ],
+      "category": "Purchasing & Receiving",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 169,
+      "term": "When should you reject food based on quality?",
+      "definitions": [
+        "When there are obvious quality problems such as unusual color, texture, or smell; when food appears slimy or moldy; or when food shows evidence of pest damage."
+      ],
+      "category": "Purchasing & Receiving",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 170,
+      "term": "What temperatures are required for hot TCS food at receiving?",
+      "definitions": [
+        "Hot TCS food must be received at 135°F (57°C) or higher. If it is below 135°F, reject it."
+      ],
+      "category": "Purchasing & Receiving",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 171,
+      "term": "How do you prevent pests from entering with deliveries?",
+      "definitions": [
+        "Inspect deliveries carefully before accepting; refuse deliveries that show pest evidence; remove cardboard boxes as soon as possible after delivery; purchase only from reputable, approved suppliers."
+      ],
+      "category": "Purchasing & Receiving",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 172,
+      "term": "What are the general guidelines for storing food?",
+      "definitions": [
+        "Keep all food at correct temperatures; keep food covered; store food only in designated storage areas; follow FIFO (first in, first out); keep storage areas clean and dry; follow manufacturer's storage instructions."
+      ],
+      "category": "Storage",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 173,
+      "term": "Why is it important to label stored food?",
+      "definitions": [
+        "Labels help staff identify food and know when to use it. Unlabeled food may be used past its safe window, confused with another food, or discarded unnecessarily."
+      ],
+      "category": "Storage",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 174,
+      "term": "What information must be on labels for ready-to-eat TCS food stored in the operation?",
+      "definitions": [
+        "Name of the food and the date by which it must be sold, eaten, or thrown out (use-by date)."
+      ],
+      "category": "Storage",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 175,
+      "term": "What labels are needed for food prepped in-house?",
+      "definitions": [
+        "The name of the food and the date it was prepared (or the use-by date). Labels can be written on tape, tags, or directly on the container."
+      ],
+      "category": "Storage",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 176,
+      "term": "What is the maximum number of days ready-to-eat TCS food can be kept?",
+      "definitions": [
+        "7 days when stored at 41°F (5°C) or lower. Once the 7-day limit is reached, discard the food."
+      ],
+      "category": "Storage",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 177,
+      "term": "What are the two date-marking systems that can be used?",
+      "definitions": [
+        "Prep date (the date the food was made); or use-by date (the last date the food can be used or served). Either system is acceptable."
+      ],
+      "category": "Storage",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 178,
+      "term": "What is the use-by date when TCS ingredients with different dates are combined?",
+      "definitions": [
+        "The use-by date of the combined dish is the same as the earliest use-by date of any ingredient used."
+      ],
+      "category": "Storage",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 179,
+      "term": "What are the correct storage temperatures for different types of food?",
+      "definitions": [
+        "Cold TCS food: 41°F (5°C) or lower. Frozen food: frozen solid. Hot held food: 135°F (57°C) or higher. Dry goods: 50°F–70°F (10°C–21°C)."
+      ],
+      "category": "Storage",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 180,
+      "term": "What is FIFO?",
+      "definitions": [
+        "First In, First Out — a rotation method where older inventory is used before newer inventory. Store items with the earliest use-by dates in front and place newer items behind them. This prevents food from expiring before it can be used."
+      ],
+      "category": "Storage",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 181,
+      "term": "What are the guidelines for storing supplies and nonfood items?",
+      "definitions": [
+        "Store away from food, utensils, single-use items, and equipment; store off the floor and away from walls; store chemicals in a secure, locked location away from food storage areas."
+      ],
+      "category": "Storage",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 182,
+      "term": "What are the container guidelines for food storage?",
+      "definitions": [
+        "Use food-grade, durable, leak-proof containers with tight-fitting covers. NEVER store food in empty chemical containers or store chemicals in empty food containers."
+      ],
+      "category": "Storage",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 183,
+      "term": "How should you keep storage areas clean and safe?",
+      "definitions": [
+        "Clean and sanitize regularly; inspect regularly for signs of pests; keep areas dry and well ventilated; remove empty cardboard boxes immediately (pests hide in them); check use-by dates regularly and discard expired food."
+      ],
+      "category": "Storage",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 184,
+      "term": "What is the correct storage order in a cooler or refrigerator?",
+      "definitions": [
+        "Store by minimum internal cooking temperature from top to bottom: ready-to-eat food (top) → seafood → whole cuts of beef and pork → ground meat and ground fish → whole and ground poultry (bottom, needs highest cooking temp). This prevents raw meat from dripping onto food with lower cooking temperatures."
+      ],
+      "category": "Storage",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 185,
+      "term": "Where should food be stored?",
+      "definitions": [
+        "At least 6 inches (15 cm) off the floor; away from walls; not under exposed or leaking pipes; not under water sprinkler heads; not in restrooms, locker rooms, garbage rooms, mechanical rooms, or any area with vermin."
+      ],
+      "category": "Storage",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 186,
+      "term": "What should be stored in dry-storage areas?",
+      "definitions": [
+        "Canned goods, baking supplies, cereals, dry goods, and other nonperishable items. Ideal temperature: 50°F–70°F (10°C–21°C), 50–60% relative humidity, and good ventilation."
+      ],
+      "category": "Storage",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 187,
+      "term": "How can cross-contamination occur in storage areas?",
+      "definitions": [
+        "Raw meat dripping onto ready-to-eat food; storing food uncovered; storing food in contaminated containers; using contaminated equipment to retrieve stored food."
+      ],
+      "category": "Storage",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 188,
+      "term": "How do you prevent cross-contamination in storage?",
+      "definitions": [
+        "Store raw meat, seafood, and poultry below and away from ready-to-eat food; always keep food covered; store food in clean, food-grade containers; use clean and sanitized equipment."
+      ],
+      "category": "Storage",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 189,
+      "term": "What is the most important step before prepping food?",
+      "definitions": [
+        "Make sure the work area and all equipment are clean and sanitized."
+      ],
+      "category": "Preparation & Cooking",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 190,
+      "term": "What are the general guidelines for prepping food?",
+      "definitions": [
+        "Set up workstations with only what is needed; keep food covered when not working with it; work with one type of food at a time; limit the amount prepped to what can be handled safely; put TCS food away immediately when done; wash hands before beginning and after any interruptions."
+      ],
+      "category": "Preparation & Cooking",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 191,
+      "term": "What are food additives?",
+      "definitions": [
+        "Substances added to food intentionally to improve safety, shelf life, color, flavor, or texture. Only use approved additives in the correct amounts; NEVER use them to alter the appearance of spoiled food or disguise contamination."
+      ],
+      "category": "Preparation & Cooking",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 192,
+      "term": "When should you throw out food during prep?",
+      "definitions": [
+        "When it may have been contaminated; when its temperature may have been in the danger zone for 4 or more cumulative hours; when there are signs of spoilage; when in doubt, throw it out."
+      ],
+      "category": "Preparation & Cooking",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 193,
+      "term": "What is reconditioning food?",
+      "definitions": [
+        "Attempting to make food safe after it has been mishandled or contaminated. Food contaminated by pathogens or chemicals generally cannot be safely reconditioned and must be thrown out."
+      ],
+      "category": "Preparation & Cooking",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 194,
+      "term": "What are the approved methods for thawing food?",
+      "definitions": [
+        "1. In a cooler at 41°F (5°C) or lower. 2. Under cool running drinkable water at 70°F (21°C) or lower. 3. In a microwave — only if food will be cooked immediately after. 4. As part of the cooking process (food goes straight from frozen to cooking)."
+      ],
+      "category": "Preparation & Cooking",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 195,
+      "term": "What are the guidelines for thawing fish that will be served raw or undercooked?",
+      "definitions": [
+        "Certain fish must be frozen by the supplier before it can be served raw or undercooked (e.g., sushi). The freezing process destroys parasites. The operation should keep documentation proving the fish was correctly frozen."
+      ],
+      "category": "Preparation & Cooking",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 196,
+      "term": "What are the guidelines for prepping raw produce?",
+      "definitions": [
+        "Wash all produce before cutting, cooking, or serving. Wash hands first; rinse produce under cool running water; scrub firm produce with a clean produce brush; rinse leafy greens thoroughly; use clean, sanitized cutting boards and utensils; prep in a designated produce sink — NEVER in a handwashing or dishwashing sink."
+      ],
+      "category": "Preparation & Cooking",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 197,
+      "term": "What are the guidelines for prepping eggs?",
+      "definitions": [
+        "Use pasteurized eggs when preparing dishes that won't be fully cooked (e.g., Caesar dressing, hollandaise, eggnog, mousse). Discard cracked or dirty eggs. Refrigerate unused eggs immediately. Avoid pooling eggs unless they will be used immediately or quickly chilled after pooling."
+      ],
+      "category": "Preparation & Cooking",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 198,
+      "term": "What are the guidelines for making salads with TCS ingredients?",
+      "definitions": [
+        "Keep all salad ingredients at 41°F (5°C) or lower throughout prep; work in small batches; refrigerate prepared salads immediately if not served right away; use clean and sanitized equipment for each ingredient."
+      ],
+      "category": "Preparation & Cooking",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 199,
+      "term": "What are the guidelines for using ice?",
+      "definitions": [
+        "Use ice only from an approved source; store ice in a clean, sanitary ice machine or bin; use a clean scoop and store the scoop outside the ice bin in a designated holder; NEVER use bare hands to scoop ice; NEVER use ice that was used to keep food cold as an ingredient."
+      ],
+      "category": "Preparation & Cooking",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 200,
+      "term": "What is a variance?",
+      "definitions": [
+        "A written document issued by the regulatory authority that allows an operation to use a process that differs from standard food code requirements (e.g., curing, smoking, sprouting seeds, using live shellfish as garnish). The operation must demonstrate it can still produce safe food."
+      ],
+      "category": "Preparation & Cooking",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 201,
+      "term": "What is the minimum internal cooking temperature for poultry?",
+      "definitions": [
+        "165°F (74°C) for 15 seconds. Includes: whole or ground chicken, turkey, and duck; stuffed fish, meat, poultry, or pasta; dishes that include previously cooked TCS ingredients (like casseroles and soups)."
+      ],
+      "category": "Preparation & Cooking",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 202,
+      "term": "What is the minimum internal cooking temperature for ground meat?",
+      "definitions": [
+        "155°F (68°C) for 15 seconds. Includes: ground beef, pork, and other ground meats; injected meats (marinades, brining solutions injected into the meat); mechanically tenderized or reconstructed meats; shell eggs that will be hot-held before serving."
+      ],
+      "category": "Preparation & Cooking",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 203,
+      "term": "What is the minimum internal cooking temperature for whole-muscle cuts of meat, seafood, and shell eggs?",
+      "definitions": [
+        "145°F (63°C) for 15 seconds. Includes: seafood; steaks and chops of beef, pork, veal, and lamb; commercially raised game animals; shell eggs cooked to order. Roasts of beef, pork, veal, and lamb require 145°F (63°C) for 4 minutes."
+      ],
+      "category": "Preparation & Cooking",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 204,
+      "term": "What is the minimum internal cooking temperature for fruits, vegetables, grains, and legumes?",
+      "definitions": [
+        "135°F (57°C). Required when these foods are cooked for hot holding (e.g., cooked oatmeal at a breakfast buffet, baked potatoes at a salad bar). Commercially processed ready-to-eat food must also reach 135°F before hot holding."
+      ],
+      "category": "Preparation & Cooking",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 205,
+      "term": "What are the microwave cooking guidelines?",
+      "definitions": [
+        "When cooking raw animal food in a microwave: rotate or stir throughout cooking; cover the food; heat to 25°F (14°C) above the required minimum internal temperature; let it stand covered for 2 minutes after cooking so heat equalizes throughout."
+      ],
+      "category": "Preparation & Cooking",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 206,
+      "term": "What is partial cooking?",
+      "definitions": [
+        "Partially cooking food during prep and finishing it later. It is generally not allowed unless: the food is immediately chilled after partial cooking; it will be cooked to minimum temperature before serving; and the operation has a HACCP plan or variance approved by the regulatory authority."
+      ],
+      "category": "Preparation & Cooking",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 207,
+      "term": "When are consumer advisories required?",
+      "definitions": [
+        "Whenever a menu offers raw or undercooked animal foods (e.g., oysters on the half shell, medium-rare burgers, sushi). The menu must include a disclosure (written statement identifying the raw or undercooked item) and a reminder (informing customers of the increased risk of foodborne illness)."
+      ],
+      "category": "Preparation & Cooking",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 208,
+      "term": "Who is considered a highly susceptible population (HSP)?",
+      "definitions": [
+        "People who are most at risk for severe foodborne illness: preschool-age children, elderly people, pregnant women, and people with weakened immune systems (e.g., those with HIV/AIDS, cancer patients on chemotherapy, transplant recipients)."
+      ],
+      "category": "Preparation & Cooking",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 209,
+      "term": "What foods cannot be served to a highly susceptible population?",
+      "definitions": [
+        "Raw or undercooked animal foods; raw seed sprouts; unpasteurized juice or cider; home-canned foods. These restrictions apply to facilities such as healthcare institutions, nursing homes, assisted-living facilities, and schools for children."
+      ],
+      "category": "Preparation & Cooking",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 210,
+      "term": "What are the rules for cooking wild game animals?",
+      "definitions": [
+        "Commercially raised game animals may be cooked to 145°F (63°C) for 15 seconds. Wild game animals received by the operation must be cooked to 165°F (74°C) for 15 seconds because contamination risk is higher."
+      ],
+      "category": "Preparation & Cooking",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 211,
+      "term": "What temperature must hot TCS food be held at?",
+      "definitions": [
+        "135°F (57°C) or higher."
+      ],
+      "category": "Holding, Cooling & Reheating",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 212,
+      "term": "What are the hot holding guidelines?",
+      "definitions": [
+        "Hold TCS food at 135°F (57°C) or higher; use warming trays, steam tables, or bain-maries; check temperatures regularly; stir food to distribute heat evenly; NEVER mix old and new food together in a pan."
+      ],
+      "category": "Holding, Cooling & Reheating",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 213,
+      "term": "What temperature must cold TCS food be held at?",
+      "definitions": [
+        "41°F (5°C) or lower."
+      ],
+      "category": "Holding, Cooling & Reheating",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 214,
+      "term": "What are the cold holding guidelines?",
+      "definitions": [
+        "Hold TCS food cold at 41°F (5°C) or lower; keep food covered; NEVER use cold holding equipment to cool hot food; check temperatures regularly; nest pans in ice or use refrigerated displays."
+      ],
+      "category": "Holding, Cooling & Reheating",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 215,
+      "term": "What should you do if hot food drops below 135°F during holding?",
+      "definitions": [
+        "If food was in the temperature danger zone for less than 4 cumulative hours, reheat it to 165°F (74°C) within 2 hours and return it to hot holding at 135°F or higher. If it was in the danger zone for 4 or more hours, throw it out."
+      ],
+      "category": "Holding, Cooling & Reheating",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 216,
+      "term": "What should you do if cold food goes above 41°F during holding?",
+      "definitions": [
+        "If food has been in the temperature danger zone for less than 4 cumulative hours, bring it back to 41°F (5°C) or lower quickly. If it has been in the danger zone for 4 or more hours, throw it out."
+      ],
+      "category": "Holding, Cooling & Reheating",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 217,
+      "term": "What is time as a public health control?",
+      "definitions": [
+        "Using time alone (instead of temperature monitoring) to ensure TCS food safety. Food can be held at any temperature for a limited time — up to 4 hours — before it must be discarded."
+      ],
+      "category": "Holding, Cooling & Reheating",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 218,
+      "term": "When using time as a public health control, what must the operation do?",
+      "definitions": [
+        "Have a written procedure approved by the regulatory authority; label food with the time it was removed from temperature control and the time it must be discarded; discard food when the time limit expires — food CANNOT be returned to temperature control after being held under time control."
+      ],
+      "category": "Holding, Cooling & Reheating",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 219,
+      "term": "What are the two-stage cooling requirements for TCS food?",
+      "definitions": [
+        "Stage 1: Cool food from 135°F (57°C) to 70°F (21°C) within 2 hours. Stage 2: Cool food from 70°F (21°C) to 41°F (5°C) or lower within the next 4 hours. Total cooling time must not exceed 6 hours."
+      ],
+      "category": "Holding, Cooling & Reheating",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 220,
+      "term": "Why is cooling food quickly so important?",
+      "definitions": [
+        "Bacteria multiply rapidly between 135°F and 41°F. Improperly cooled food is a leading cause of foodborne illness because bacteria have time to grow to dangerous levels as food cools too slowly through the temperature danger zone."
+      ],
+      "category": "Holding, Cooling & Reheating",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 221,
+      "term": "What are the methods for cooling food quickly?",
+      "definitions": [
+        "Place food in smaller, shallower containers (2–4 inches deep); use an ice-water bath and stir frequently; use a blast or tumble chiller; add ice or cold water directly as an ingredient (e.g., into soups); stir hot liquid food with ice paddles."
+      ],
+      "category": "Holding, Cooling & Reheating",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 222,
+      "term": "What should you do when storing hot food for cooling?",
+      "definitions": [
+        "Leave food uncovered or loosely covered while cooling so steam can escape and heat dissipates faster. Once fully cooled to 41°F (5°C) or lower, cover tightly and label with the date and use-by date."
+      ],
+      "category": "Holding, Cooling & Reheating",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 223,
+      "term": "What are the reheating guidelines for food that will be hot held?",
+      "definitions": [
+        "Reheat food to an internal temperature of 165°F (74°C) for 15 seconds within 2 hours before placing it in hot holding equipment. If food does not reach 165°F within 2 hours, throw it out."
+      ],
+      "category": "Holding, Cooling & Reheating",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 224,
+      "term": "What are the reheating guidelines for commercially processed ready-to-eat food?",
+      "definitions": [
+        "Commercially processed, ready-to-eat food (e.g., hot dogs, canned soup) only needs to reach 135°F (57°C) before hot holding — it does not need to reach 165°F because it was fully cooked during processing."
+      ],
+      "category": "Holding, Cooling & Reheating",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 225,
+      "term": "What equipment can be used to reheat food?",
+      "definitions": [
+        "Conventional ovens, ranges, broilers, steamers, and microwaves. NEVER use hot holding equipment (steam tables, warming trays, chafing dishes) to reheat food — they cannot heat food fast enough to reach safe temperatures within 2 hours."
+      ],
+      "category": "Holding, Cooling & Reheating",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 226,
+      "term": "What are the safe food serving guidelines?",
+      "definitions": [
+        "Never handle ready-to-eat food with bare hands; use clean utensils, tongs, deli paper, or single-use gloves; never re-serve food that was returned by a customer; keep serving areas clean and monitor for temperature issues."
+      ],
+      "category": "Serving",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 227,
+      "term": "What are kitchen staff responsibilities when plating and serving food?",
+      "definitions": [
+        "Handle glasses by the base or stem — never by the rim. Handle dishes by the bottom or edge — never by food-contact surfaces. Avoid touching food-contact areas of plates, bowls, or utensils."
+      ],
+      "category": "Serving",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 228,
+      "term": "Can you refill customers' cups or glasses?",
+      "definitions": [
+        "Single-use (disposable) cups must never be reused. Reusable cups or glasses may be refilled only if they are properly washed, rinsed, and sanitized first. NEVER refill a cup or container that was used to hold chemicals."
+      ],
+      "category": "Serving",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 229,
+      "term": "What are service staff responsibilities when handling utensils?",
+      "definitions": [
+        "Carry utensils by their handles; avoid touching food-contact surfaces; store utensils with handles up and out of food; NEVER use bare hands to pick up ice — use a designated clean scoop or tongs."
+      ],
+      "category": "Serving",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 230,
+      "term": "What are the guidelines for handling tableware?",
+      "definitions": [
+        "Use clean and sanitized tableware for each new customer; store utensils with handles up in holders or dispensers so customers only touch the handles; keep utensil handles out of food in containers."
+      ],
+      "category": "Serving",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 231,
+      "term": "Can food be re-served from a customer's plate?",
+      "definitions": [
+        "No. Food served to one customer cannot be served to another. Exception: pre-packaged food with an intact, unbroken seal (e.g., wrapped crackers or unopened condiment packets) that was not touched or opened."
+      ],
+      "category": "Serving",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 232,
+      "term": "What are the guidelines for self-service areas?",
+      "definitions": [
+        "Use sneeze guards and covers to protect food; label all food clearly; keep hot food at 135°F or higher and cold food at 41°F or lower; provide clean utensils for each food item with handles out of food; replace soiled utensils regularly; monitor temperatures; keep the area clean."
+      ],
+      "category": "Serving",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 233,
+      "term": "What are the guidelines for labeling bulk unpackaged food in self-service areas?",
+      "definitions": [
+        "All unpackaged food in self-service bulk bins or containers must be labeled with: the name of the food; a list of ingredients (for multi-ingredient foods); and all major allergens."
+      ],
+      "category": "Serving",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 234,
+      "term": "What are the guidelines for off-site (catering) service?",
+      "definitions": [
+        "Keep food safe during transport using insulated, temperature-maintaining carriers; label all food containers; have access to handwashing facilities; use only safe, potable water; know who is responsible for setup and service; bring enough supplies to avoid bare-hand contact; check temperatures on arrival."
+      ],
+      "category": "Serving",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 235,
+      "term": "What are the vending machine guidelines?",
+      "definitions": [
+        "Use only TCS food from approved, reputable sources; label items with use-by dates; refrigerate TCS food at 41°F (5°C) or lower; check and log temperatures regularly; keep machines clean and sanitized inside and out; inspect for signs of pests."
+      ],
+      "category": "Serving",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 236,
+      "term": "What is a food safety management system?",
+      "definitions": [
+        "A group of procedures and practices consistently followed to prevent foodborne illness. It identifies potential hazards and takes steps to prevent them before they cause a problem."
+      ],
+      "category": "HACCP & Active Management",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 237,
+      "term": "What programs does a food safety management system include?",
+      "definitions": [
+        "Personal hygiene program; food safety training; supplier selection and specifications; quality control and assurance; cleaning and sanitation program; facility design and equipment maintenance; pest control program."
+      ],
+      "category": "HACCP & Active Management",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 238,
+      "term": "What is active managerial control?",
+      "definitions": [
+        "The proactive approach a manager uses to identify food safety risk factors and control them before they cause illness. It includes developing policies, training staff, monitoring practices, and taking corrective actions."
+      ],
+      "category": "HACCP & Active Management",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 239,
+      "term": "How do you achieve active managerial control?",
+      "definitions": [
+        "Identify risks in your operation; implement controls (policies and procedures); monitor controls to ensure they are working; verify through observation and testing; take corrective actions when standards are not met; train and retrain staff continuously."
+      ],
+      "category": "HACCP & Active Management",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 240,
+      "term": "What are the 5 FDA public health interventions for active managerial control?",
+      "definitions": [
+        "1. Demonstration of knowledge (certified food manager on staff). 2. Employee health policies (illness reporting and exclusion). 3. Controlling hands as a vehicle of contamination (handwashing, gloves, no bare-hand contact). 4. Purchasing food from approved sources. 5. Protection of food from contamination during flow of food."
+      ],
+      "category": "HACCP & Active Management",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 241,
+      "term": "What is HACCP?",
+      "definitions": [
+        "Hazard Analysis Critical Control Point — a food safety system that identifies and controls biological, chemical, and physical hazards that present significant risks at specific points in the flow of food through an operation."
+      ],
+      "category": "HACCP & Active Management",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 242,
+      "term": "What are the 7 HACCP principles?",
+      "definitions": [
+        "1. Conduct a hazard analysis. 2. Identify critical control points (CCPs). 3. Establish critical limits for each CCP. 4. Establish monitoring procedures. 5. Identify corrective actions. 6. Verify that the system works. 7. Establish record-keeping and documentation procedures."
+      ],
+      "category": "HACCP & Active Management",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 243,
+      "term": "HACCP Principle 1 — Conduct a hazard analysis",
+      "definitions": [
+        "Identify all biological, chemical, and physical hazards that could cause illness or injury at each step in the flow of food. Then determine which hazards are significant enough to require a control measure."
+      ],
+      "category": "HACCP & Active Management",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 244,
+      "term": "HACCP Principle 2 — Identify critical control points (CCPs)",
+      "definitions": [
+        "A critical control point (CCP) is a point in the flow of food where a hazard can be prevented, eliminated, or reduced to safe levels. Common CCPs include cooking, cooling, and receiving (e.g., checking receiving temperatures for TCS food)."
+      ],
+      "category": "HACCP & Active Management",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 245,
+      "term": "What is the difference between a control point and a critical control point?",
+      "definitions": [
+        "A control point is any step in the flow of food where you can control a hazard. A critical control point (CCP) is a step where loss of control could result in an unacceptable health risk. All CCPs are control points, but not all control points are CCPs."
+      ],
+      "category": "HACCP & Active Management",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 246,
+      "term": "HACCP Principle 3 — Establish critical limits",
+      "definitions": [
+        "A critical limit is the minimum or maximum value to which a biological, chemical, or physical hazard must be controlled at a CCP to prevent, eliminate, or reduce illness. Example: poultry must reach at least 165°F (74°C) for 15 seconds."
+      ],
+      "category": "HACCP & Active Management",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 247,
+      "term": "HACCP Principle 4 — Establish monitoring procedures",
+      "definitions": [
+        "Define who monitors each CCP, how it is monitored, and how often. Example: a cook checks the internal temperature of every batch of chicken with a calibrated thermometer and records the result on a log."
+      ],
+      "category": "HACCP & Active Management",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 248,
+      "term": "HACCP Principle 5 — Identify corrective actions",
+      "definitions": [
+        "A corrective action is a step taken whenever a critical limit is not met. Example: if poultry doesn't reach 165°F, continue cooking; if it still doesn't reach temp within the time limit, throw it out and document the action."
+      ],
+      "category": "HACCP & Active Management",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 249,
+      "term": "HACCP Principle 6 — Verify that the system works",
+      "definitions": [
+        "Periodically confirm that the HACCP plan is being followed and is effective. Methods include: reviewing monitoring records; observing staff; testing equipment for accuracy; analyzing customer complaints and illness reports."
+      ],
+      "category": "HACCP & Active Management",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 250,
+      "term": "HACCP Principle 7 — Establish record-keeping and documentation procedures",
+      "definitions": [
+        "Maintain accurate written records of: the hazard analysis; CCPs and critical limits; monitoring activities and results; corrective actions taken; verification activities; and employee training. Records prove the HACCP plan is working."
+      ],
+      "category": "HACCP & Active Management",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 251,
+      "term": "What specialized processing methods require a HACCP plan or variance?",
+      "definitions": [
+        "Smoking food as a means of preservation; curing food; using food additives to alter pH or water activity for preservation; custom-processing animals for personal use; using ROP (reduced oxygen packaging) methods; sprouting seeds or beans; offering live shellfish from a display tank."
+      ],
+      "category": "HACCP & Active Management",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 252,
+      "term": "What does ROP (Reduced Oxygen Packaging) include?",
+      "definitions": [
+        "Modified atmosphere packaging (MAP); vacuum packing; cook-chill processing; sous vide cooking. ROP methods require strict temperature and HACCP controls because low-oxygen environments can allow growth of dangerous anaerobic pathogens such as Clostridium botulinum."
+      ],
+      "category": "HACCP & Active Management",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 253,
+      "term": "When must a variance be requested from the regulatory authority?",
+      "definitions": [
+        "When an operation wants to use a process that differs from standard food code — such as smoking food for preservation, curing meat, serving raw or undercooked menu items to high-risk populations, using live shellfish as a table garnish, sprouting seeds, or using ROP methods."
+      ],
+      "category": "HACCP & Active Management",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 254,
+      "term": "What are the flooring, wall, and ceiling requirements in a foodservice operation?",
+      "definitions": [
+        "Materials must be smooth, non-absorbent, and easy to clean. Floors in food prep and dishwashing areas must be slip-resistant. Coved bases (curved junctions between floors and walls) prevent buildup. Ceilings must be sealed to prevent moisture and pest entry."
+      ],
+      "category": "Facilities & Equipment",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 255,
+      "term": "What is NSF International?",
+      "definitions": [
+        "An independent organization that tests and certifies foodservice equipment and materials to verify they are safe, non-toxic, and easy to clean. Look for the NSF mark on equipment to confirm it meets food safety standards."
+      ],
+      "category": "Facilities & Equipment",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 256,
+      "term": "What are the standards for equipment used in a foodservice operation?",
+      "definitions": [
+        "Equipment must be: smooth, durable, and nonporous; corrosion resistant; easy to clean; nonabsorbent; able to withstand repeated cleaning and sanitizing. It should be certified by NSF or an equivalent third-party organization."
+      ],
+      "category": "Facilities & Equipment",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 257,
+      "term": "What are the installation requirements for stationary equipment?",
+      "definitions": [
+        "Equipment mounted on legs must have at least 6 inches (15 cm) of floor clearance for cleaning underneath. If clearance is not possible, equipment must be sealed to the floor. Equipment mounted on table legs requires at least 4 inches of clearance from the counter."
+      ],
+      "category": "Facilities & Equipment",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 258,
+      "term": "What are the requirements for a three-compartment sink?",
+      "definitions": [
+        "Must have three separate compartments for washing, rinsing, and sanitizing. Each compartment must be large enough to fully submerge the largest items being cleaned. Drainboards must be on each end to hold soiled and clean items."
+      ],
+      "category": "Facilities & Equipment",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 259,
+      "term": "What are the requirements for handwashing stations?",
+      "definitions": [
+        "Must be conveniently located in: restrooms; prep areas; service areas; and near dishwashing areas. Must supply hot and cold running water, soap, and paper towels or a hand dryer, and have a waste container. Must be accessible at all times — NEVER block or repurpose for food prep or dishwashing."
+      ],
+      "category": "Facilities & Equipment",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 260,
+      "term": "What are the lighting requirements in a foodservice operation?",
+      "definitions": [
+        "Adequate lighting is required in all areas where food is stored, prepared, and served. Light bulbs located above food storage, prep areas, or equipment must be shielded or shatter-resistant to prevent glass from falling into food if they break."
+      ],
+      "category": "Facilities & Equipment",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 261,
+      "term": "What are the ventilation requirements in a foodservice operation?",
+      "definitions": [
+        "Ventilation systems must remove grease, smoke, steam, and heat from cooking areas. Exhaust hoods must extend over all cooking equipment. Filters must be cleaned regularly. Systems must be inspected and maintained to prevent grease buildup and fire hazards."
+      ],
+      "category": "Facilities & Equipment",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 262,
+      "term": "What are the plumbing and water requirements for a foodservice operation?",
+      "definitions": [
+        "The operation must have potable (drinkable) water from an approved source. Hot and cold running water must be available at all sinks. Plumbing must be installed and maintained by a licensed plumber and meet local code."
+      ],
+      "category": "Facilities & Equipment",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 263,
+      "term": "What is a backflow preventer and why is it required?",
+      "definitions": [
+        "A device that prevents contaminated water from flowing backward into the potable water supply (backflow). Required wherever there is a cross-connection — a physical link between the potable water supply and a source of contamination (e.g., a hose submerged in a mop bucket)."
+      ],
+      "category": "Facilities & Equipment",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 264,
+      "term": "What are the requirements for garbage disposal in a foodservice operation?",
+      "definitions": [
+        "Garbage must be removed from prep and service areas as quickly as possible; use leak-proof, covered containers lined with plastic bags; wash and sanitize containers regularly; keep outdoor dumpsters covered, clean, and away from the building; clean up spills immediately."
+      ],
+      "category": "Facilities & Equipment",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 265,
+      "term": "How should a dishwashing machine be maintained and installed?",
+      "definitions": [
+        "Install according to manufacturer's instructions; ensure proper water temperature, pressure, and drainage; keep the machine accessible for cleaning and maintenance; clean and inspect machines regularly; check and log final rinse temperatures daily."
+      ],
+      "category": "Facilities & Equipment",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 266,
+      "term": "What is the difference between cleaning and sanitizing?",
+      "definitions": [
+        "Cleaning removes food and other soil from a surface. Sanitizing reduces pathogens on a surface to safe levels. Both steps are necessary — a surface must be cleaned before it can be effectively sanitized."
+      ],
+      "category": "Cleaning & Sanitizing",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 267,
+      "term": "What types of cleaners are available and what are the guidelines for using them?",
+      "definitions": [
+        "Detergents (general surface cleaning); degreasers (remove grease from equipment and surfaces); delimers (remove mineral deposits); abrasive cleaners (scrub hard surfaces). Always: use approved cleaners; follow manufacturer's directions; store away from food; keep labels readable."
+      ],
+      "category": "Cleaning & Sanitizing",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 268,
+      "term": "What are the two methods of sanitizing food-contact surfaces?",
+      "definitions": [
+        "Heat sanitizing: expose the surface to high heat for the correct amount of time. Chemical sanitizing: apply an approved chemical sanitizer at the correct concentration, temperature, contact time, and pH."
+      ],
+      "category": "Cleaning & Sanitizing",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 269,
+      "term": "What is heat sanitizing?",
+      "definitions": [
+        "Using hot water or hot air to reduce pathogens on surfaces. For immersion: water must be at least 171°F (77°C) for 30 seconds. High-temperature dishwashing machines use hot water at 180°F (82°C) or higher for the final rinse."
+      ],
+      "category": "Cleaning & Sanitizing",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 270,
+      "term": "What is chemical sanitizing?",
+      "definitions": [
+        "Applying an approved chemical sanitizer to a clean surface at the correct concentration, temperature, and for the correct contact time to reduce pathogens to safe levels. The surface must be clean before sanitizing."
+      ],
+      "category": "Cleaning & Sanitizing",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 271,
+      "term": "What factors affect the effectiveness of chemical sanitizers?",
+      "definitions": [
+        "Concentration: too little won't sanitize; too much can be toxic and leave residue. Temperature: most sanitizers work best in warm water. Contact time: sanitizer must stay on surface long enough. pH: water pH affects sanitizer performance. Water hardness: minerals in water can reduce effectiveness."
+      ],
+      "category": "Cleaning & Sanitizing",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 272,
+      "term": "What are the chlorine (bleach) sanitizer guidelines?",
+      "definitions": [
+        "Concentration: 50–99 ppm. Temperature: must be 55°F–75°F (13°C–24°C) or higher depending on surface type. Contact time: 7 seconds for most surfaces. pH: must be 10 or lower. Test with appropriate test kit."
+      ],
+      "category": "Cleaning & Sanitizing",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 273,
+      "term": "What are the iodine sanitizer guidelines?",
+      "definitions": [
+        "Concentration: 12.5–25 ppm. Temperature: at least 68°F (20°C). Contact time: 30 seconds minimum. pH: 5.0 or lower for best effectiveness. Solution should be amber/yellow — color indicates proper concentration."
+      ],
+      "category": "Cleaning & Sanitizing",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 274,
+      "term": "What are the quaternary ammonium compound (quats) sanitizer guidelines?",
+      "definitions": [
+        "Concentration: per manufacturer's recommendation (usually 200–400 ppm). Temperature: at least 75°F (24°C). Contact time: 30 seconds minimum. Water hardness: follow manufacturer's guidelines. Quats are odorless and colorless — always test with a kit."
+      ],
+      "category": "Cleaning & Sanitizing",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 275,
+      "term": "What surfaces must be cleaned and sanitized?",
+      "definitions": [
+        "All food-contact surfaces (cutting boards, prep tables, utensils, equipment that touches food) must be washed, rinsed, and sanitized: before and after each use; when switching between raw meat and ready-to-eat food; after a break or interruption; after four hours of continuous use."
+      ],
+      "category": "Cleaning & Sanitizing",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 276,
+      "term": "What are the steps for cleaning and sanitizing a surface?",
+      "definitions": [
+        "1. Scrape or remove food bits. 2. Wash the surface with a detergent solution. 3. Rinse the surface with clean water. 4. Sanitize the surface using the correct sanitizer at the right concentration, temperature, and contact time. 5. Allow to air dry — NEVER towel dry a sanitized surface."
+      ],
+      "category": "Cleaning & Sanitizing",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 277,
+      "term": "How do you clean stationary (in-place) equipment?",
+      "definitions": [
+        "1. Unplug equipment. 2. Remove detachable parts and wash, rinse, and sanitize them separately. 3. Scrape and flush food from the interior. 4. Wash all food-contact surfaces with detergent. 5. Rinse with clean water. 6. Sanitize all food-contact surfaces. 7. Reassemble equipment. 8. Rewash hands."
+      ],
+      "category": "Cleaning & Sanitizing",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 278,
+      "term": "How should tableware and utensils be cleaned?",
+      "definitions": [
+        "Wash in a dishwashing machine or manually in a three-compartment sink. Both methods must wash, rinse, and sanitize in that order. Air dry all items — NEVER towel dry sanitized items."
+      ],
+      "category": "Cleaning & Sanitizing",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 279,
+      "term": "What is a high-temperature (hot water) dishwashing machine?",
+      "definitions": [
+        "A machine that uses hot water to sanitize. The final rinse must reach at least 180°F (82°C) at the dish surface. Use a maximum registering thermometer or heat-sensitive tape to verify temperature."
+      ],
+      "category": "Cleaning & Sanitizing",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 280,
+      "term": "What is a chemical sanitizing dishwashing machine?",
+      "definitions": [
+        "A machine that uses chemical sanitizer instead of high-heat rinsing. Items are exposed to the sanitizer during the final rinse cycle. Must use correct sanitizer type and concentration; check concentration regularly with test strips."
+      ],
+      "category": "Cleaning & Sanitizing",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 281,
+      "term": "What are the steps for using a three-compartment sink?",
+      "definitions": [
+        "1. Fill compartment 1 with warm detergent water (at least 110°F / 43°C). 2. Fill compartment 2 with clear, warm rinse water. 3. Fill compartment 3 with sanitizer solution at the correct concentration and temperature. 4. Wash; rinse; sanitize (submerge for required contact time); air dry on the drain board."
+      ],
+      "category": "Cleaning & Sanitizing",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 282,
+      "term": "How should clean tableware and utensils be stored?",
+      "definitions": [
+        "Store clean items in a clean, dry location; keep them off the floor; protect from dust and contamination; store glasses upside down and utensils handles-up; do not stack wet items."
+      ],
+      "category": "Cleaning & Sanitizing",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 283,
+      "term": "How should nonfood-contact surfaces be cleaned?",
+      "definitions": [
+        "Clean as often as necessary to prevent buildup of dust, grease, and soil. Surfaces such as floors, walls, shelving, and equipment exteriors should be cleaned on a schedule determined by the operation."
+      ],
+      "category": "Cleaning & Sanitizing",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 284,
+      "term": "How should you clean up vomit or diarrheal matter?",
+      "definitions": [
+        "Act quickly — vomit and diarrhea can contain Norovirus and spread rapidly. Wear disposable gloves; clean up the matter; discard items used in cleanup; sanitize the entire area (and surrounding area) with an approved sanitizer; wash hands thoroughly; document the incident."
+      ],
+      "category": "Cleaning & Sanitizing",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 285,
+      "term": "How should cleaning tools be stored?",
+      "definitions": [
+        "Store brooms, mops, and brushes in a designated area; hang them up when not in use so they can air dry; store mop buckets clean and upside down; keep cleaning tools away from food and food-contact surfaces."
+      ],
+      "category": "Cleaning & Sanitizing",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 286,
+      "term": "What are the guidelines for using and storing chemicals?",
+      "definitions": [
+        "Use only approved chemicals; follow manufacturer's directions exactly; store all chemicals in their original containers with intact labels; store away from food, utensils, and equipment; keep a Safety Data Sheet (SDS) for every chemical on site; never spray chemicals near uncovered food."
+      ],
+      "category": "Cleaning & Sanitizing",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 287,
+      "term": "How should wiping cloths be used and stored?",
+      "definitions": [
+        "Use separate wiping cloths for food-contact surfaces and nonfood-contact surfaces. Store all used wiping cloths in a sanitizer solution between uses to prevent pathogen growth. Replace sanitizer solution regularly and maintain correct concentration."
+      ],
+      "category": "Cleaning & Sanitizing",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 288,
+      "term": "How do you test sanitizer concentration?",
+      "definitions": [
+        "Use test kits (test strips) designed for the specific sanitizer type (chlorine, iodine, or quats). Test the sanitizer solution at the start of each shift and regularly throughout service. Adjust concentration if it is too high or too low."
+      ],
+      "category": "Cleaning & Sanitizing",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 289,
+      "term": "What is a master cleaning schedule?",
+      "definitions": [
+        "A written plan that lists what should be cleaned, who is responsible, how often, and what method/tools and chemicals to use. Helps ensure all areas are cleaned consistently and on a regular basis."
+      ],
+      "category": "Cleaning & Sanitizing",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 290,
+      "term": "Why are pests dangerous in a foodservice operation?",
+      "definitions": [
+        "Pests (cockroaches, rodents, flies, etc.) carry pathogens and can contaminate food, surfaces, and equipment. Pest infestations can cause foodborne illness outbreaks, damage food, and result in regulatory closure of the operation."
+      ],
+      "category": "Pest Control",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 291,
+      "term": "What are the three basic rules of pest management?",
+      "definitions": [
+        "1. Deny pests access to the operation. 2. Deny pests food, water, and shelter inside the operation. 3. Work with a licensed pest control operator (PCO) to eliminate any pests that do enter."
+      ],
+      "category": "Pest Control",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 292,
+      "term": "How do you deny pests access to and shelter within the operation?",
+      "definitions": [
+        "Seal all cracks, gaps, and holes in walls, floors, ceilings, and around pipes and utilities; install door sweeps and screens; keep doors closed; inspect incoming deliveries carefully; store food in sealed containers; remove cardboard boxes immediately; keep storage areas clean and dry."
+      ],
+      "category": "Pest Control",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 293,
+      "term": "What are the signs of a pest infestation?",
+      "definitions": [
+        "Droppings or urine trails; gnaw or chew marks; damaged food packaging; tracks or rub marks along walls; nesting materials (shredded paper, fabric); live or dead insects or rodents; a musty or oily odor."
+      ],
+      "category": "Pest Control",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 294,
+      "term": "What should you do if you suspect a pest infestation?",
+      "definitions": [
+        "Contact a licensed pest control operator (PCO) immediately; work with the PCO to identify the pest and extent of the infestation; follow the PCO's treatment plan; document all treatments; correct conditions that allowed pests in; notify the regulatory authority if required."
+      ],
+      "category": "Pest Control",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 295,
+      "term": "What does a pest control operator (PCO) do?",
+      "definitions": [
+        "A licensed professional who inspects for pests, identifies the type and extent of an infestation, recommends and implements a treatment plan, and advises the operation on preventing future infestations. Work with a PCO as part of an integrated pest management (IPM) approach."
+      ],
+      "category": "Pest Control",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 296,
+      "term": "What is OSHA and how does it affect foodservice?",
+      "definitions": [
+        "OSHA (Occupational Safety and Health Administration) is a federal agency that establishes and enforces workplace safety standards. It requires foodservice operations to provide a safe working environment, train staff on chemical hazards, maintain Safety Data Sheets, and protect staff from physical hazards."
+      ],
+      "category": "Government & Regulations",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 297,
+      "term": "What is a Safety Data Sheet (SDS), formerly called MSDS?",
+      "definitions": [
+        "A document provided by a chemical manufacturer that includes: the chemical's name and identifiers; health hazards; physical properties; safe handling and storage requirements; first-aid measures; and emergency response procedures. Must be kept on file and accessible to all staff."
+      ],
+      "category": "Government & Regulations",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 298,
+      "term": "How do you develop a cleaning program for a foodservice operation?",
+      "definitions": [
+        "Identify all items and areas that need cleaning; assign responsibilities to specific staff; set a cleaning frequency for each item; choose appropriate tools and chemicals; write step-by-step procedures; create a master cleaning schedule; train staff and verify compliance."
+      ],
+      "category": "Government & Regulations",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 299,
+      "term": "What should a master cleaning schedule include?",
+      "definitions": [
+        "What needs to be cleaned; who is responsible for cleaning it; when it should be cleaned (frequency); how it should be cleaned (procedures and chemicals to use); and what tools are needed. Post it in a visible location."
+      ],
+      "category": "Government & Regulations",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 300,
+      "term": "What are the food safety training guidelines for staff?",
+      "definitions": [
+        "Train all new staff before they begin work; provide task-specific training for their duties; use training materials in the staff's primary language; conduct ongoing and refresher training; document all training; model correct behavior as a manager at all times."
+      ],
+      "category": "Government & Regulations",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 301,
+      "term": "How do you monitor your cleaning program?",
+      "definitions": [
+        "Observe staff performing cleaning tasks; review completed master cleaning schedule logs; inspect surfaces after cleaning using visual checks or ATP (adenosine triphosphate) testing; take corrective action when cleaning standards are not met; document monitoring and corrective actions."
+      ],
+      "category": "Government & Regulations",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 302,
+      "term": "What happens during a regulatory inspection?",
+      "definitions": [
+        "A health inspector visits the operation to verify it complies with food safety regulations. The inspector observes practices, checks temperatures, reviews records, and inspects facilities. Violations are documented and must be corrected within a specified timeframe."
+      ],
+      "category": "Government & Regulations",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 303,
+      "term": "What should you do when a regulatory authority inspector arrives?",
+      "definitions": [
+        "Cooperate fully and treat the inspector professionally; ask for their credentials; accompany the inspector throughout the inspection; take notes and document anything they note; ask questions if something is unclear; correct any critical violations immediately if possible; sign the inspection report."
+      ],
+      "category": "Government & Regulations",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 304,
+      "term": "What is a critical violation in a health inspection?",
+      "definitions": [
+        "A violation that is most likely to directly cause a foodborne illness — such as improper food temperatures, bare-hand contact with ready-to-eat food, or using unapproved food sources. Critical violations typically require immediate correction."
+      ],
+      "category": "Government & Regulations",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 305,
+      "term": "What can a regulatory authority do to enforce food safety regulations?",
+      "definitions": [
+        "Issue inspection reports with required corrections; assess fines or penalties; suspend or revoke operating permits; require retraining; close the operation temporarily or permanently if it poses an imminent health hazard."
+      ],
+      "category": "Government & Regulations",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": 306,
+      "term": "What are the requirements for a certified food protection manager?",
+      "definitions": [
+        "Many jurisdictions require at least one certified food protection manager per operation. The manager must pass an accredited food safety certification exam (such as ServSafe Manager). Certification must be renewed periodically per local requirements."
+      ],
+      "category": "Government & Regulations",
+      "tags": [],
+      "images": [],
+      "aliases": [],
+      "notes": ""
+    }
+  ]
+}

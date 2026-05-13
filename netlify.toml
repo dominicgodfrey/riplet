@@ -1,0 +1,9 @@
+[build]
+  command   = "npm run build"
+  publish   = "dist"
+
+# Route every request through index.html so React Router handles navigation.
+[[redirects]]
+  from   = "/*"
+  to     = "/index.html"
+  status = 200
